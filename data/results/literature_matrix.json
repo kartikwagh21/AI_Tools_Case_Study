@@ -1,0 +1,723 @@
+{
+  "tool": "qwen",
+  "model": "qwen/qwen3.8-27b",
+  "total_papers": 10,
+  "rows": [
+    {
+      "paper_id": "P01",
+      "title": "Balanced time perspective, time management disposition, and resilience: a moderated mediation model of academic performance",
+      "authors": "Yan Li",
+      "year": 2025,
+      "license": "CC-BY",
+      "research_question": "How does balanced time perspective influence academic performance in high school students, and what roles do time management disposition and resilience play in this relationship?",
+      "methodology": "The study surveyed 1,076 high school students using self-report questionnaires to assess balanced time perspective, time management disposition, and resilience. Academic performance was evaluated using standardized test scores, and the data were analyzed with the PROCESS macro for SPSS to test a moderated mediation model.",
+      "paraphrased_takeaway": "Balanced time perspective enhances academic performance primarily by improving time management habits, a pathway that is strengthened by high levels of resilience. These findings suggest that educational interventions should focus on developing both temporal balance and psychological resilience to support student achievement.",
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "citation_verdicts": "P01-REF1:Correct, P01-REF2:Correct",
+      "human_review_status": "Pending Human Review",
+      "reviewer_notes": "Quotes verified; awaiting human approval."
+    },
+    {
+      "paper_id": "P02",
+      "title": "Academic Performance of Excellence: The Impact of Self-Regulated Learning and Academic Time Management Planning",
+      "authors": "Ab\u00edlio Afonso Louren\u00e7o, Maria Ol\u00edmpia Paiva",
+      "year": 2024,
+      "license": "CC-BY",
+      "research_question": "How do self-regulated learning processes and time management planning influence student academic performance in Mother Tongue and Mathematics?",
+      "methodology": "The study analyzed data from 688 primary school students in northern Portugal using the Inventory of Self-Regulated Learning Processes and the Inventory of Time Management Planning. School and personal data sheets were also utilized to assess performance in specific subjects.",
+      "paraphrased_takeaway": "The study demonstrates that self-regulated learning fosters better time management strategies among primary school students. Consequently, effective short and long-term planning is significantly linked to improved academic outcomes in core subjects.",
+      "verified_quotes": 2,
+      "total_quotes": 2,
+      "citation_verdicts": "P02-REF1:Correct, P02-REF2:Correct, P02-REF3:Correct",
+      "human_review_status": "Pending Human Review",
+      "reviewer_notes": "Quotes verified; awaiting human approval."
+    },
+    {
+      "paper_id": "P03",
+      "title": "Mitigating Student Cynicism for Sustainable Academic Performance: University Identification and Academic Self-Efficacy",
+      "authors": "Burcu Tosun, Fatih \u00c7etin",
+      "year": 2025,
+      "license": "CC-BY",
+      "research_question": "How do student cynicism, university identification, and academic self-efficacy interact to influence academic performance in Turkish higher education?",
+      "methodology": "The study utilized a cross-sectional design with self-reported survey data collected from 630 university students in Ankara, T\u00fcrkiye. It applied social identity and social cognitive theories to analyze relationships among cynicism dimensions, identification, self-efficacy, and performance.",
+      "paraphrased_takeaway": "While institutional cynicism significantly undermines student-university identification, academic cynicism exhibits a complex U-shaped link with performance. Universities should prioritize building trust and enhancing self-efficacy to support student resilience and sustainable academic success.",
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "citation_verdicts": "P03-REF1:Correct, P03-REF2:Wrong, P03-REF3:Correct, P03-REF4:Correct, P03-REF5:Wrong",
+      "human_review_status": "Needs Revision",
+      "reviewer_notes": "Flagged by Stage 3 check."
+    },
+    {
+      "paper_id": "P04",
+      "title": "Student health behavior and academic performance",
+      "authors": "Peter R. Reuter, Bridget L. Forster",
+      "year": 2021,
+      "license": "CC-BY",
+      "research_question": "How do various health behaviors and habits of university students correlate with their academic achievement as measured by GPA?",
+      "methodology": "The study utilized an anonymous online survey distributed to 614 undergraduate students over two years to collect data on health behaviors and self-reported GPA. Standard Least Squares Models were applied to analyze the differences in GPA across different health habits.",
+      "paraphrased_takeaway": "University students who engage in positive health habits like eating breakfast and exercising tend to report higher academic performance, while those who use substances or work excessive hours report lower grades. Although the statistical effects are small, the significant impact of vaping suggests a need for further research and student education on health choices.",
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "citation_verdicts": "P04-REF1:Correct, P04-REF2:Partly correct, P04-REF3:Wrong, P04-REF4:Correct, P04-REF5:Correct",
+      "human_review_status": "Needs Revision",
+      "reviewer_notes": "Flagged by Stage 3 check."
+    },
+    {
+      "paper_id": "P05",
+      "title": "How Did It Get So Late So Soon? The Effects of Time Management Knowledge and Practice on Students\u2019 Time Management Skills and Academic Performance",
+      "authors": "Sebastian Trentepohl, Julia Waldeyer, Jens Fleischer et al.",
+      "year": 2022,
+      "license": "CC-BY",
+      "research_question": "How do interventions focused on imparting time management knowledge compare to those focused on practice in improving students' skills and academic performance?",
+      "methodology": "The study employed a randomized experiment with 118 university students, assigning those with time management deficits to knowledge, practice, or control groups over one semester. Academic performance was measured using final exam scores.",
+      "paraphrased_takeaway": "Practical time management training is more effective than knowledge-only instruction for enhancing student skills and potentially boosting grades. The study suggests that actively practicing time management strategies leads to better academic outcomes than simply learning about them.",
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "citation_verdicts": "P05-REF1:Correct, P05-REF2:Correct, P05-REF3:Correct, P05-REF4:Correct, P05-REF5:Correct",
+      "human_review_status": "Pending Human Review",
+      "reviewer_notes": "Quotes verified; awaiting human approval."
+    },
+    {
+      "paper_id": "P06",
+      "title": "AI Use and Academic Performance Among University Students: The Role of Study Habits",
+      "authors": "Jessica Mar\u00eda Rojas-Mora, Di\u00f3genes de Jes\u00fas Ram\u00edrez-Ram\u00edrez, Cristian David Correa-\u00c1lvarez",
+      "year": 2026,
+      "license": "CC-BY",
+      "research_question": "How does the routine use of artificial intelligence for studying relate to academic performance when controlling for study habits and student characteristics?",
+      "methodology": "The study analyzed a cross-sectional survey of 357 university students across 14 academic programs. It examined the relationship between AI usage metrics and self-reported GPA and academic performance using adjusted statistical models.",
+      "paraphrased_takeaway": "While AI tools are widely adopted by university students, their direct impact on academic performance is not statistically significant when traditional study habits are considered. Instead, the effectiveness of a student's study methods remains the primary driver of academic success.",
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "citation_verdicts": "P06-REF1:Correct, P06-REF2:Correct, P06-REF3:Correct, P06-REF4:Correct, P06-REF5:Correct",
+      "human_review_status": "Pending Human Review",
+      "reviewer_notes": "Quotes verified; awaiting human approval."
+    },
+    {
+      "paper_id": "P07",
+      "title": "Academic procrastination and academic engagement among dentistry students at a Peruvian university: a cross-sectional study",
+      "authors": "Dorothy Luisa Mel\u00e9ndez Morote, Alex David Vidal Mosquera, Heiden Peche Buquez",
+      "year": 2026,
+      "license": "CC-BY",
+      "research_question": "This study investigated the association between academic procrastination and academic engagement, including its specific dimensions, among dental students at a Peruvian university.",
+      "methodology": "A cross-sectional analytical study was conducted using 426 complete records from three campuses of Universidad de San Mart\u00edn de Porres. Academic procrastination and engagement were measured using PASS-derived and UWES-Student scales, with associations evaluated via Spearman\u2019s rho.",
+      "paraphrased_takeaway": "Dental students who reported higher levels of procrastination consistently demonstrated lower levels of academic engagement, vigor, dedication, and absorption. These findings suggest that addressing self-regulatory difficulties like procrastination may be crucial for enhancing student involvement in demanding clinical programs.",
+      "verified_quotes": 1,
+      "total_quotes": 3,
+      "citation_verdicts": "P07-REF1:Correct, P07-REF2:Wrong, P07-REF3:Correct",
+      "human_review_status": "Needs Revision",
+      "reviewer_notes": "Flagged by Stage 3 check."
+    },
+    {
+      "paper_id": "P08",
+      "title": "Lifestyle Habits Predict Academic Performance in High School Students: The Adolescent Student Academic Performance Longitudinal Study (ASAP)",
+      "authors": "Marie-Maude Dubuc, Myl\u00e8ne Aubertin-Leheudre, Antony D. Karelis",
+      "year": 2019,
+      "license": "CC-BY",
+      "research_question": "Can specific lifestyle habits predict longitudinal changes in cognitive control and academic performance among high school students?",
+      "methodology": "A three-year prospective longitudinal study was conducted with 187 seventh to ninth-grade students, assessing lifestyle habits, cognitive control, and academic performance annually.",
+      "paraphrased_takeaway": "This longitudinal study demonstrates that specific lifestyle behaviors, including sleep, diet, and screen usage, are significant predictors of academic and cognitive outcomes in adolescents. The impact of these habits varies by gender, with screen time affecting females and study habits influencing males more distinctly.",
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "citation_verdicts": "P08-REF1:Correct, P08-REF2:Correct, P08-REF3:Correct, P08-REF4:Correct, P08-REF5:Correct",
+      "human_review_status": "Pending Human Review",
+      "reviewer_notes": "Quotes verified; awaiting human approval."
+    },
+    {
+      "paper_id": "P09",
+      "title": "Academic boredom and learning engagement among university students: a serial mediation model involving mind wandering and academic procrastination",
+      "authors": "Zhenghan Jiao, Shanyan Song, Yongqiang Li",
+      "year": 2026,
+      "license": "CC-BY",
+      "research_question": "How do mind wandering and academic procrastination mediate the relationship between academic boredom and learning engagement among university students?",
+      "methodology": "The study surveyed 706 second- and third-year undergraduates in western China using self-report measures for boredom, mind wandering, procrastination, and engagement. Data were analyzed using PROCESS Model 6 with 5,000 bootstrap resamples to test specific and serial indirect effects.",
+      "paraphrased_takeaway": "Academic boredom reduces learning engagement partly by triggering mind wandering and subsequent academic procrastination. These cognitive and behavioral pathways operate serially, explaining over half of the negative impact of boredom on student engagement.",
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "citation_verdicts": "P09-REF1:Correct, P09-REF2:Correct",
+      "human_review_status": "Pending Human Review",
+      "reviewer_notes": "Quotes verified; awaiting human approval."
+    },
+    {
+      "paper_id": "P10",
+      "title": "\u201cWhen Will You Graduate?\u201d\u2014A Qualitative Study on Academic Procrastination Among Italian University Students",
+      "authors": "Jacopo Postiglione, Elisabetta Fenizia, Santa Parrello et al.",
+      "year": 2026,
+      "license": "CC-BY",
+      "research_question": "How do Italian university students perceive and experience academic procrastination within the context of contemporary societal pressures?",
+      "methodology": "The study employed a qualitative design involving ten focus groups with 89 Bachelor\u2019s degree students. The recorded and transcribed data were analyzed using Thematic Analysis of Elementary Contexts and Reflexive Thematic Analysis.",
+      "paraphrased_takeaway": "This qualitative study highlights that academic procrastination among Italian students is driven by a combination of personal self-regulation challenges and structural university factors. Understanding these dynamics is essential for developing educational policies that support student well-being and developmental needs.",
+      "verified_quotes": 2,
+      "total_quotes": 3,
+      "citation_verdicts": "P10-REF1:Correct, P10-REF2:Partly correct, P10-REF3:Correct, P10-REF4:Correct, P10-REF5:Partly correct",
+      "human_review_status": "Needs Revision",
+      "reviewer_notes": "Flagged by Stage 3 check."
+    }
+  ],
+  "summaries": [
+    {
+      "paper_id": "P01",
+      "research_question": "How does balanced time perspective influence academic performance in high school students, and what roles do time management disposition and resilience play in this relationship?",
+      "methodology": "The study surveyed 1,076 high school students using self-report questionnaires to assess balanced time perspective, time management disposition, and resilience. Academic performance was evaluated using standardized test scores, and the data were analyzed with the PROCESS macro for SPSS to test a moderated mediation model.",
+      "key_findings": [
+        {
+          "claim": "Balanced time perspective has a positive direct effect on academic performance.",
+          "evidence_quote": "BTP positively predicted academic performance, with time management disposition mediating this relationship.",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Time management disposition acts as a mediator between balanced time perspective and academic performance.",
+          "evidence_quote": "BTP positively predicted academic performance, with time management disposition mediating this relationship.",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Resilience moderates the indirect effect, making it stronger for students with higher resilience.",
+          "evidence_quote": "The indirect effect was further moderated by resilience, demonstrating a stronger effect among students with higher resilience levels.",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "Not explicitly stated in provided excerpt.",
+      "citations_mentioned": [
+        {
+          "title": "Time perspective, intended academic engagement, and academic performance",
+          "authors": [
+            "Barnett"
+          ],
+          "year": 2020
+        },
+        {
+          "title": "Beyond time management: how the latest research on time perspective and perceived time use can assist clients with time-related concerns",
+          "authors": [
+            "Boniwell"
+          ],
+          "year": 2005
+        }
+      ],
+      "paraphrased_takeaway": "Balanced time perspective enhances academic performance primarily by improving time management habits, a pathway that is strengthened by high levels of resilience. These findings suggest that educational interventions should focus on developing both temporal balance and psychological resilience to support student achievement."
+    },
+    {
+      "paper_id": "P02",
+      "research_question": "How do self-regulated learning processes and time management planning influence student academic performance in Mother Tongue and Mathematics?",
+      "methodology": "The study analyzed data from 688 primary school students in northern Portugal using the Inventory of Self-Regulated Learning Processes and the Inventory of Time Management Planning. School and personal data sheets were also utilized to assess performance in specific subjects.",
+      "key_findings": [
+        {
+          "claim": "Self-regulated learning positively influences how students plan their time management.",
+          "evidence_quote": "self-regulated learning has a positive influence on how students plan time management, both in the short and long term",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "There is a significant positive relationship between time management planning and academic performance.",
+          "evidence_quote": "positive and statistically significant relationship is observed between short-term and long-term time management planning and students\u2019 academic performance",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "Not explicitly stated in provided excerpt.",
+      "citations_mentioned": [
+        {
+          "title": "Programa de interven\u00e7\u00e3o em autorregula\u00e7\u00e3o da aprendizagem: Impacto no conhecimento e nas percep\u00e7\u00f5es de estudantes de licenciatura",
+          "authors": [
+            "Arcoverde"
+          ],
+          "year": 2022
+        },
+        {
+          "title": "Concep\u00e7\u00f5es de aprendizagem em estudantes portugueses do primeiro ciclo do Ensino B\u00e1sico",
+          "authors": [
+            "Figueira"
+          ],
+          "year": 2019
+        },
+        {
+          "title": "Estrat\u00e9gias de autorregula\u00e7\u00e3o da aprendizagem e forma\u00e7\u00e3o de professores: Revis\u00e3o sistem\u00e1tica do per\u00edodo 2014\u20132019",
+          "authors": [
+            "Costa"
+          ],
+          "year": 2022
+        }
+      ],
+      "paraphrased_takeaway": "The study demonstrates that self-regulated learning fosters better time management strategies among primary school students. Consequently, effective short and long-term planning is significantly linked to improved academic outcomes in core subjects."
+    },
+    {
+      "paper_id": "P03",
+      "research_question": "How do student cynicism, university identification, and academic self-efficacy interact to influence academic performance in Turkish higher education?",
+      "methodology": "The study utilized a cross-sectional design with self-reported survey data collected from 630 university students in Ankara, T\u00fcrkiye. It applied social identity and social cognitive theories to analyze relationships among cynicism dimensions, identification, self-efficacy, and performance.",
+      "key_findings": [
+        {
+          "claim": "Institutional cynicism negatively impacts how strongly students identify with their university.",
+          "evidence_quote": "institutional cynicism is the strongest negative predictor of student\u2013university identification",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Academic cynicism has a non-linear relationship with performance, where extreme levels may correlate with slight improvements.",
+          "evidence_quote": "academic cynicism shows a curvilinear (U-shaped) relationship with academic performance",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Self-efficacy strengthens the positive effect of university identification on academic outcomes.",
+          "evidence_quote": "academic self-efficacy moderates the relationship between identification and performance",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "Not explicitly stated in provided excerpt.",
+      "citations_mentioned": [
+        {
+          "title": "Development and Validation of a Scale for Measuring Cynical Attitudes toward College",
+          "authors": [
+            "Brockway"
+          ],
+          "year": 2002
+        },
+        {
+          "title": "Hope, Optimism and Self-Efficacy: A System of Competence and Control Enhancing African American College Students Academic Well-Being",
+          "authors": [
+            "Robinson"
+          ],
+          "year": 2009
+        },
+        {
+          "title": "Learning Difficulties, Academic Well-Being and Educational Dropout: A Person-Centred Approach",
+          "authors": [
+            "Korhonen"
+          ],
+          "year": 2014
+        },
+        {
+          "title": "The Impact of Positive Youth Development Attributes and Life Satisfaction on Academic Well-Being: A Longitudinal Mediation Study",
+          "authors": [
+            "Shek"
+          ],
+          "year": 2020
+        },
+        {
+          "title": "A Search of Different Maladjusted Behaviours of Adolescents Inside and Outside of Classroom and The Causal Factors That Are Responsible for Their Behaviours",
+          "authors": [
+            "Singha"
+          ],
+          "year": 2016
+        }
+      ],
+      "paraphrased_takeaway": "While institutional cynicism significantly undermines student-university identification, academic cynicism exhibits a complex U-shaped link with performance. Universities should prioritize building trust and enhancing self-efficacy to support student resilience and sustainable academic success."
+    },
+    {
+      "paper_id": "P04",
+      "research_question": "How do various health behaviors and habits of university students correlate with their academic achievement as measured by GPA?",
+      "methodology": "The study utilized an anonymous online survey distributed to 614 undergraduate students over two years to collect data on health behaviors and self-reported GPA. Standard Least Squares Models were applied to analyze the differences in GPA across different health habits.",
+      "key_findings": [
+        {
+          "claim": "Positive health behaviors like breakfast consumption and physical activity are associated with higher GPAs.",
+          "evidence_quote": "positive associations between breakfast consumption, physical activity, and strength training and self-reported GPA",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Negative health behaviors such as excessive sleep, work hours, and substance use correlate with lower GPAs.",
+          "evidence_quote": "negative associations between the hours of sleep per night, hours worked per week, fast food and energy drinks consumption",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "The observed associations between health behaviors and academic performance have small effect sizes.",
+          "evidence_quote": "the effect sizes for these health behaviors were low",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "The study relied on self-reported GPA and health behaviors, and the effect sizes for the associations found were low.",
+      "citations_mentioned": [
+        {
+          "title": "The effects of breakfast on behavior and academic performance in children and adolescents",
+          "authors": [
+            "Adolphus"
+          ],
+          "year": 2013
+        },
+        {
+          "title": "Overall tobacco trends",
+          "authors": [
+            "American Lung Association"
+          ],
+          "year": 2020
+        },
+        {
+          "title": "Work participation and academic achievement: theoretical and practical implications",
+          "authors": [
+            "Andemariam"
+          ],
+          "year": 2015
+        },
+        {
+          "title": "The academic consequences of marijuana use during college",
+          "authors": [
+            "Arria"
+          ],
+          "year": 2015
+        },
+        {
+          "title": "Nonmedical prescription stimulant use among college students: why we need to do something and what we need to do",
+          "authors": [
+            "Arria"
+          ],
+          "year": 2010
+        }
+      ],
+      "paraphrased_takeaway": "University students who engage in positive health habits like eating breakfast and exercising tend to report higher academic performance, while those who use substances or work excessive hours report lower grades. Although the statistical effects are small, the significant impact of vaping suggests a need for further research and student education on health choices."
+    },
+    {
+      "paper_id": "P05",
+      "research_question": "How do interventions focused on imparting time management knowledge compare to those focused on practice in improving students' skills and academic performance?",
+      "methodology": "The study employed a randomized experiment with 118 university students, assigning those with time management deficits to knowledge, practice, or control groups over one semester. Academic performance was measured using final exam scores.",
+      "key_findings": [
+        {
+          "claim": "Both intervention groups showed significant improvements in time management skills, with the practice group performing better.",
+          "evidence_quote": "The results showed significant time management improvements for both time management intervention groups, but the time management practice group appeared superior.",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "The time management practice group achieved better academic performance, although the results were inconsistent.",
+          "evidence_quote": "Academic performance was better in the time management practice group also, although the results were inconsistent.",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Time management skills mediated the effect of practice on academic performance.",
+          "evidence_quote": "The effect of time management practice on academic performance was mediated by students\u2019 time management skills.",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "Not explicitly stated in provided excerpt.",
+      "citations_mentioned": [
+        {
+          "title": "Negotiating the freshman year: Challenges and strategies among first-year college students",
+          "authors": [
+            "Clark"
+          ],
+          "year": 2005
+        },
+        {
+          "title": "The relation between self-regulated learning and academic achievement across childhood and adolescence: A meta-analysis",
+          "authors": [
+            "Dent"
+          ],
+          "year": 2016
+        },
+        {
+          "title": "Mind the gap: Are students prepared for higher education?",
+          "authors": [
+            "Lowe"
+          ],
+          "year": 2003
+        },
+        {
+          "title": "A conceptual framework for assessing motivation and self-regulated learning in college students",
+          "authors": [
+            "Pintrich"
+          ],
+          "year": 2004
+        },
+        {
+          "title": "\u2018It\u2019s almost a mindset that teachers need to change\u2019: First-year students\u2019 need to be inducted into time management",
+          "authors": [
+            "Jansen"
+          ],
+          "year": 2010
+        }
+      ],
+      "paraphrased_takeaway": "Practical time management training is more effective than knowledge-only instruction for enhancing student skills and potentially boosting grades. The study suggests that actively practicing time management strategies leads to better academic outcomes than simply learning about them."
+    },
+    {
+      "paper_id": "P06",
+      "research_question": "How does the routine use of artificial intelligence for studying relate to academic performance when controlling for study habits and student characteristics?",
+      "methodology": "The study analyzed a cross-sectional survey of 357 university students across 14 academic programs. It examined the relationship between AI usage metrics and self-reported GPA and academic performance using adjusted statistical models.",
+      "key_findings": [
+        {
+          "claim": "AI usage was highly prevalent among the surveyed students.",
+          "evidence_quote": "61.1% of respondents reported using AI almost always or always for study",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Study method effectiveness was the strongest predictor of academic outcomes.",
+          "evidence_quote": "study method effectiveness was the most consistent correlate of both GPA",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "AI usage metrics did not show significant associations with performance after adjusting for controls.",
+          "evidence_quote": "AI use frequency, perceived usefulness, and number of tools were not statistically significant",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "The survey did not distinguish between different purposes or quality of AI use, limiting the ability to determine if relationships vary by usage type.",
+      "citations_mentioned": [
+        {
+          "title": "Artificial intelligence in studies\u2014Use of ChatGPT and AI-based tools among students in Germany",
+          "authors": [
+            "Mayer"
+          ],
+          "year": 2023
+        },
+        {
+          "title": "Perceptions and usage of AI chatbots among students in higher education across genders, academic levels and fields of study",
+          "authors": [
+            "Ou"
+          ],
+          "year": 2024
+        },
+        {
+          "title": "ChatGPT for good? On opportunities and challenges of large language models for education",
+          "authors": [
+            "Kasneci"
+          ],
+          "year": 2023
+        },
+        {
+          "title": "What if the devil is my guardian angel? ChatGPT as a case study of using chatbots in education",
+          "authors": [
+            "Tlili"
+          ],
+          "year": 2023
+        },
+        {
+          "title": "\u201cSo what if ChatGPT wrote it?\u201d Multidisciplinary perspectives on opportunities, challenges, and implications of generative conversational AI for research, practice, and policy",
+          "authors": [
+            "Dwivedi"
+          ],
+          "year": 2023
+        }
+      ],
+      "paraphrased_takeaway": "While AI tools are widely adopted by university students, their direct impact on academic performance is not statistically significant when traditional study habits are considered. Instead, the effectiveness of a student's study methods remains the primary driver of academic success."
+    },
+    {
+      "paper_id": "P07",
+      "research_question": "This study investigated the association between academic procrastination and academic engagement, including its specific dimensions, among dental students at a Peruvian university.",
+      "methodology": "A cross-sectional analytical study was conducted using 426 complete records from three campuses of Universidad de San Mart\u00edn de Porres. Academic procrastination and engagement were measured using PASS-derived and UWES-Student scales, with associations evaluated via Spearman\u2019s rho.",
+      "key_findings": [
+        {
+          "claim": "Higher levels of academic procrastination were moderately associated with lower total academic engagement.",
+          "evidence_quote": "Higher procrastination was moderately associated with lower total engagement (rho = \u22120.424, 95% CI -0.503 to \u22120.341; p &lt; 0.001)",
+          "section_hint": "Abstract",
+          "quote_verified": false
+        },
+        {
+          "claim": "Procrastination showed inverse associations with the specific engagement dimensions of vigor, dedication, and absorption.",
+          "evidence_quote": "Inverse associations were also observed for dedication (rho = \u22120.397, 95% CI -0.475 to \u22120.309; p &lt; 0.001) and absorption (rho = \u22120.385, 95% CI -0.464 to \u22120.298; p &lt; 0.001)",
+          "section_hint": "Abstract",
+          "quote_verified": false
+        },
+        {
+          "claim": "The study found consistent negative relationships between procrastination and engagement across the multicampus sample.",
+          "evidence_quote": "Greater academic procrastination was consistently associated with lower academic engagement in this multicampus sample",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "The study was cross-sectional and based on self-report, so findings do not establish causality or demonstrate that any form of procrastination is adaptive.",
+      "citations_mentioned": [
+        {
+          "title": "When procrastination pays off: role of knowledge sharing ability, autonomous motivation, and task involvement for employee creativity",
+          "authors": [
+            "Adeel"
+          ],
+          "year": 2023
+        },
+        {
+          "title": "Procrastination in university students: a proposal of a theoretical model",
+          "authors": [
+            "Araya-Castillo"
+          ],
+          "year": 2023
+        },
+        {
+          "title": "The interplay of academic procrastination, self-generated stress, and self-reported bruxism among medical and dental students: a cross-sectional study",
+          "authors": [
+            "Babayi\u011fit"
+          ],
+          "year": 2024
+        }
+      ],
+      "paraphrased_takeaway": "Dental students who reported higher levels of procrastination consistently demonstrated lower levels of academic engagement, vigor, dedication, and absorption. These findings suggest that addressing self-regulatory difficulties like procrastination may be crucial for enhancing student involvement in demanding clinical programs."
+    },
+    {
+      "paper_id": "P08",
+      "research_question": "Can specific lifestyle habits predict longitudinal changes in cognitive control and academic performance among high school students?",
+      "methodology": "A three-year prospective longitudinal study was conducted with 187 seventh to ninth-grade students, assessing lifestyle habits, cognitive control, and academic performance annually.",
+      "key_findings": [
+        {
+          "claim": "Screen time was negatively associated with academic performance and cognitive control in female students.",
+          "evidence_quote": "in female students, screen time measures were negatively correlated with academic performance and cognitive control",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Changes in sleeping habits were linked to changes in academic performance for both genders.",
+          "evidence_quote": "changes (\u0394s) in sleeping habits were associated with \u0394s in academic performance in both genders",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Lifestyle habits such as studying time and eating habits explained variance in academic performance changes for male students.",
+          "evidence_quote": "in male students, studying time, eating, and sleeping habits appear to explain the variance in the \u0394s of academic performance measures",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "Not explicitly stated in provided excerpt.",
+      "citations_mentioned": [
+        {
+          "title": "A model of the development of frontal lobe functioning: Findings from a meta-analysis",
+          "authors": [
+            "Romine"
+          ],
+          "year": 2005
+        },
+        {
+          "title": "Health associations with meeting new 24-hour movement guidelines for Canadian children and youth",
+          "authors": [
+            "Carson"
+          ],
+          "year": 2017
+        },
+        {
+          "title": "Smoking, physical activity and breakfast consumption among secondary school students in a southwestern Ontario community",
+          "authors": [
+            "Cohen"
+          ],
+          "year": 2003
+        },
+        {
+          "title": "Associations between 24 hour movement behaviours and global cognition in US children: A cross-sectional observational study",
+          "authors": [
+            "Walsh"
+          ],
+          "year": 2018
+        },
+        {
+          "title": "Motor skills and school performance in children with daily physical education in school\u2014A 9-year intervention study",
+          "authors": [
+            "Ericsson"
+          ],
+          "year": 2014
+        }
+      ],
+      "paraphrased_takeaway": "This longitudinal study demonstrates that specific lifestyle behaviors, including sleep, diet, and screen usage, are significant predictors of academic and cognitive outcomes in adolescents. The impact of these habits varies by gender, with screen time affecting females and study habits influencing males more distinctly."
+    },
+    {
+      "paper_id": "P09",
+      "research_question": "How do mind wandering and academic procrastination mediate the relationship between academic boredom and learning engagement among university students?",
+      "methodology": "The study surveyed 706 second- and third-year undergraduates in western China using self-report measures for boredom, mind wandering, procrastination, and engagement. Data were analyzed using PROCESS Model 6 with 5,000 bootstrap resamples to test specific and serial indirect effects.",
+      "key_findings": [
+        {
+          "claim": "Academic boredom is significantly negatively correlated with learning engagement.",
+          "evidence_quote": "Academic boredom was negatively correlated with learning engagement",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "Mind wandering and academic procrastination act as significant serial mediators between boredom and engagement.",
+          "evidence_quote": "serial indirect effect through mind wandering followed by academic procrastination, were significant",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        },
+        {
+          "claim": "The indirect effects account for a substantial portion of the total effect of boredom on engagement.",
+          "evidence_quote": "total indirect effect was \u22120.224, 95% CI [\u22120.268, \u22120.183], accounting for 53.37% of the total effect",
+          "section_hint": "Abstract",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "Not explicitly stated in provided excerpt.",
+      "citations_mentioned": [
+        {
+          "title": "Self-regulated learning strategies and academic achievement in online higher education learning environments: a systematic review",
+          "authors": [
+            "Broadbent"
+          ],
+          "year": 2015
+        },
+        {
+          "title": "Boredom: under-aroused and restless",
+          "authors": [
+            "Danckert"
+          ],
+          "year": 2018
+        }
+      ],
+      "paraphrased_takeaway": "Academic boredom reduces learning engagement partly by triggering mind wandering and subsequent academic procrastination. These cognitive and behavioral pathways operate serially, explaining over half of the negative impact of boredom on student engagement."
+    },
+    {
+      "paper_id": "P10",
+      "research_question": "How do Italian university students perceive and experience academic procrastination within the context of contemporary societal pressures?",
+      "methodology": "The study employed a qualitative design involving ten focus groups with 89 Bachelor\u2019s degree students. The recorded and transcribed data were analyzed using Thematic Analysis of Elementary Contexts and Reflexive Thematic Analysis.",
+      "key_findings": [
+        {
+          "claim": "Academic procrastination is a widespread phenomenon affecting a majority of students.",
+          "evidence_quote": "several studies suggest that this type of procrastination affects at least 50% of students",
+          "section_hint": "Introduction",
+          "quote_verified": true
+        },
+        {
+          "claim": "Procrastination is linked to negative psychological outcomes such as distress and reduced life satisfaction.",
+          "evidence_quote": "students\u2019 procrastination is positively associated with psychological distress and negatively associated with life satisfaction",
+          "section_hint": "Introduction",
+          "quote_verified": false
+        },
+        {
+          "claim": "University environments contain specific structural factors that encourage procrastinatory behavior.",
+          "evidence_quote": "university contexts, which have been defined as \u201cprocrastination-friendly\u201d environments",
+          "section_hint": "Introduction",
+          "quote_verified": true
+        }
+      ],
+      "limitations": "Not explicitly stated in provided excerpt.",
+      "citations_mentioned": [
+        {
+          "title": "Analysis of the Relation between Academic Procrastination, Academic Rational/Irrational Beliefs, Time Preferences to Study for Exams, and Academic Achievement: A Structural Model",
+          "authors": [
+            "Balkis"
+          ],
+          "year": 2013
+        },
+        {
+          "title": "Procrastination: When Good Things Don\u2019t Come to Those Who Wait",
+          "authors": [
+            "Klingsieck"
+          ],
+          "year": 2013
+        },
+        {
+          "title": "The Nature of Procrastination: A Meta-Analytic and Theoretical Review of Quintessential Self-Regulatory Failure",
+          "authors": [
+            "Steel"
+          ],
+          "year": 2007
+        },
+        {
+          "title": "I\u2019ll Go to the Library Later: The Relationship between Academic Procrastination and Library Anxiety",
+          "authors": [
+            "Onwuegbuzie"
+          ],
+          "year": 2000
+        },
+        {
+          "title": "Academic Procrastination by Nontraditional Students",
+          "authors": [
+            "Prohaska"
+          ],
+          "year": 2000
+        }
+      ],
+      "paraphrased_takeaway": "This qualitative study highlights that academic procrastination among Italian students is driven by a combination of personal self-regulation challenges and structural university factors. Understanding these dynamics is essential for developing educational policies that support student well-being and developmental needs."
+    }
+  ]
+}

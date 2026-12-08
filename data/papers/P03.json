@@ -1,0 +1,62 @@
+{
+  "paper_id": "P03",
+  "title": "Mitigating Student Cynicism for Sustainable Academic Performance: University Identification and Academic Self-Efficacy",
+  "authors": [
+    "Burcu Tosun",
+    "Fatih Çetin"
+  ],
+  "year": 2025,
+  "venue": "Sustainability",
+  "doi": "10.3390/su17104263",
+  "url": "https://doi.org/10.3390/su17104263",
+  "license": "CC-BY",
+  "abstract": "This study explores the complex relationships among student cynicism, student–university identification, academic self-efficacy, and academic performance within the context of Turkish higher education. Drawing on social identity and social cognitive theories, student cynicism is examined through four dimensions: academic, policy-related, institutional, and social. Survey data were collected from 630 university students in Ankara, Türkiye, using a cross-sectional design and self-reported measures. The results indicate that institutional cynicism is the strongest negative predictor of student–university identification, while academic cynicism shows a curvilinear (U-shaped) relationship with academic performance, suggesting that extreme cynicism may paradoxically be linked to modest performance rebounds. Contrary to expectations, student–university identification does not significantly predict academic performance, nor does it mediate the relationship between cynicism and performance. However, academic self-efficacy moderates the relationship between identification and performance, amplifying the benefits of identification for students with higher levels of self-efficacy. These findings offer culturally grounded insights into student disengagement and highlight the importance of fostering trust, transparency, and self-efficacy to support student well-being and academic resilience, key elements in advancing Sustainable Development Goals 4 (Quality Education) and 8 (Decent Work and Economic Growth).",
+  "full_text": "Title: Mitigating Student Cynicism for Sustainable Academic Performance: University Identification and Academic Self-Efficacy\nAuthors: Burcu Tosun, Fatih Çetin (2025)\nVenue: Sustainability | License: CC-BY\n\nAbstract:\nThis study explores the complex relationships among student cynicism, student–university identification, academic self-efficacy, and academic performance within the context of Turkish higher education. Drawing on social identity and social cognitive theories, student cynicism is examined through four dimensions: academic, policy-related, institutional, and social. Survey data were collected from 630 university students in Ankara, Türkiye, using a cross-sectional design and self-reported measures. The results indicate that institutional cynicism is the strongest negative predictor of student–university identification, while academic cynicism shows a curvilinear (U-shaped) relationship with academic performance, suggesting that extreme cynicism may paradoxically be linked to modest performance rebounds. Contrary to expectations, student–university identification does not significantly predict academic performance, nor does it mediate the relationship between cynicism and performance. However, academic self-efficacy moderates the relationship between identification and performance, amplifying the benefits of identification for students with higher levels of self-efficacy. These findings offer culturally grounded insights into student disengagement and highlight the importance of fostering trust, transparency, and self-efficacy to support student well-being and academic resilience, key elements in advancing Sustainable Development Goals 4 (Quality Education) and 8 (Decent Work and Economic Growth).",
+  "references": [
+    {
+      "title": "Hope, Optimism and Self-Efficacy: A System of Competence and Control Enhancing African American College Students Academic Well-Being",
+      "authors": [
+        "Robinson"
+      ],
+      "year": 2009,
+      "doi": null,
+      "venue": "Mult. Linear Regres. Viewp."
+    },
+    {
+      "title": "Learning Difficulties, Academic Well-Being and Educational Dropout: A Person-Centred Approach",
+      "authors": [
+        "Korhonen"
+      ],
+      "year": 2014,
+      "doi": "10.1016/j.lindif.2013.12.011",
+      "venue": "Learn. Individ. Differ."
+    },
+    {
+      "title": "The Impact of Positive Youth Development Attributes and Life Satisfaction on Academic Well-Being: A Longitudinal Mediation Study",
+      "authors": [
+        "Shek"
+      ],
+      "year": 2020,
+      "doi": "10.3389/fpsyg.2020.02126",
+      "venue": "Front. Psychol."
+    },
+    {
+      "title": "A Search of Different Maladjusted Behaviours of Adolescents Inside and Outside of Classroom and The Causal Factors That Are Responsible for Their Behaviours",
+      "authors": [
+        "Singha"
+      ],
+      "year": 2016,
+      "doi": null,
+      "venue": "Int. J. Res. Soc. Sci."
+    },
+    {
+      "title": "Development and Validation of a Scale for Measuring Cynical Attitudes toward College",
+      "authors": [
+        "Brockway"
+      ],
+      "year": 2002,
+      "doi": "10.1037/0022-0663.94.1.210",
+      "venue": "J. Educ. Psychol."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "paper_id": "P09",
+  "title": "Academic boredom and learning engagement among university students: a serial mediation model involving mind wandering and academic procrastination",
+  "authors": [
+    "Zhenghan Jiao",
+    "Shanyan Song",
+    "Yongqiang Li"
+  ],
+  "year": 2026,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2026.2003480",
+  "url": "https://doi.org/10.3389/fpsyg.2026.2003480",
+  "license": "CC-BY",
+  "abstract": "Introduction Academic boredom is common among university students and is associated with lower learning engagement. This study examined the specific and serial indirect effects of mind wandering and academic procrastination in this association. Methods Participants were 706 s- and third-year undergraduates from a normal university in western China. Academic boredom, mind wandering, academic procrastination, and learning engagement were assessed using established self-report measures. Descriptive statistics, correlation analyses, and PROCESS Model 6 were conducted, with 5,000 bootstrap resamples used to test indirect effects. Results Academic boredom was negatively correlated with learning engagement and positively correlated with mind wandering and academic procrastination. The indirect effects through mind wandering and academic procrastination separately, as well as the serial indirect effect through mind wandering followed by academic procrastination, were significant. The serial indirect effect was −0.042, 95% CI [−0.058, −0.028], and the total indirect effect was −0.224, 95% CI [−0.268, −0.183], accounting for 53.37% of the total effect. The direct association between academic boredom and learning engagement remained significant. Discussion These findings suggest that mind wandering and academic procrastination may represent complementary cognitive and behavioral pathways linking academic boredom to lower learning engagement.",
+  "full_text": "Title: Academic boredom and learning engagement among university students: a serial mediation model involving mind wandering and academic procrastination\nAuthors: Zhenghan Jiao, Shanyan Song, Yongqiang Li (2026)\nVenue: Frontiers in Psychology | License: CC-BY\n\nAbstract:\nIntroduction Academic boredom is common among university students and is associated with lower learning engagement. This study examined the specific and serial indirect effects of mind wandering and academic procrastination in this association. Methods Participants were 706 s- and third-year undergraduates from a normal university in western China. Academic boredom, mind wandering, academic procrastination, and learning engagement were assessed using established self-report measures. Descriptive statistics, correlation analyses, and PROCESS Model 6 were conducted, with 5,000 bootstrap resamples used to test indirect effects. Results Academic boredom was negatively correlated with learning engagement and positively correlated with mind wandering and academic procrastination. The indirect effects through mind wandering and academic procrastination separately, as well as the serial indirect effect through mind wandering followed by academic procrastination, were significant. The serial indirect effect was −0.042, 95% CI [−0.058, −0.028], and the total indirect effect was −0.224, 95% CI [−0.268, −0.183], accounting for 53.37% of the total effect. The direct association between academic boredom and learning engagement remained significant. Discussion These findings suggest that mind wandering and academic procrastination may represent complementary cognitive and behavioral pathways linking academic boredom to lower learning engagement.\n\nOpen-Access Full-Text Excerpt:\n1. \n[Introduction]\n As university learning places greater demands on student autonomy, academic success increasingly depends on how students regulate attention, motivation, and behavior ( Broadbent and Poon, 2015 ). Learning engagement is an important indicator of students’ active involvement in the learning process, encompassing cognitive, emotional, and behavioral dimensions, and is closely associated with academic adjustment and success ( Fredricks et al., 2004 ). In higher education, engagement is commonly reflected in vigor, dedication, and absorption during learning ( Schaufeli et al., 2002 ) and is shaped by both the learning environment and students’ psychological states ( Kahu and Nelson, 2018 ). Academic emotions are particularly relevant to attention, motivation, and learning behavior ( Pekrun, 2006 ), and recent theoretical developments have further emphasized the sustained role of emotions throughout the learning process ( Pekrun, 2024 ). As a typical negative, low-arousal achievement emotion, academic boredom is characterized by reduced interest, difficulty sustaining attention, and a tendency to disengage from ongoing learning activities ( Pekrun et al., 2010 ). Meta-analytic evidence indicates that academic boredom is generally negatively associated with learning motivation, learning behavior, and academic outcomes ( Tze et al., 2016 ). Examining this relationship may help clarify the psychological processes associated with engagement in university learning. Control–value theory situates academic boredom among negative, deactivating achievement emotions and links it to reduced effort, participation, motivation, and self-regulation ( Pekrun, 2006 ; Pekrun et al., 2010 ). Boredom may also become intertwined with engagement beyond momentary emotional experiences. Higher levels of classroom boredom have been associated with lower levels of effort regulation, dedication, and participation ( Tze et al., 2014 ; Tze et al., 2016 ). In higher education, boredom has likewise been linked to lower classroom engagement and poorer academic performance ( Sharp et al., 2020 ; Sharp et al., 2021 ), with similar patterns reported across different courses and cultural contexts ( Dewaele and Li, 2021 ; Tempelaar and Niculescu, 2023 ). When students repeatedly perceive learning content as monotonous, unengaging, or difficult to sustain interest in, their motivation and active involvement in learning tend to decline ( Santana-Monagas and Núñez, 2026 ). A comparable pattern has been observed across different forms of academic boredom ( Nerantzaki et al., 2026 ). An attention-based account of boredom further identifies difficulty engaging attention with meaningful activity as central to the experience of boredom ( Eastwood et al., 2012 ). Although this literature consistently links boredom with weaker engagement, it offers less clarity about the forms of self-regulatory difficulty involved. In particular, attentional disengagement during an ongoing learning activity and behavioral delay in initiating or completing intended academic work represent distinct difficulties. An unresolved question is whether these difficulties have distinct associations with engagement and whether their interrelation helps account for boredom-related disengagement. One potential attentional correlate of the boredom–engagement relationship is mind wandering. It generally refers to a shift of attention away from the ongoing task toward task-unrelated internal thoughts, reflecting a temporary decoupling of attention from current goals ( Smallwood and Schooler, 2015 ). In learning contexts, mind wandering may occur either spontaneously or with some degree of intentionality ( Seli et al., 2016 ). When learning activities are monotonous or insufficiently engaging, experiences of boredom are more likely to be accompanied by increased mind wandering ( Danckert et al., 2018 ). Attentional disengagement is common in classroom settings and tends to increase as task duration extends; it has also been associated with poorer memory for learning materials and lower academic performance ( Risko et al., 2012 ; Wammes et al., 2016 ). Such attentional shifts can also disrupt the sustained processing of instructional content ( Szpunar et al., 2013 ), and evidence generally indicates a negative association between mind wandering and learning outcomes ( Wong et al., 2022 ). In authentic university classroom settings, boredom proneness has been associated with more frequent task-unrelated thought, which in turn has been linked to lower course interest and poorer academic performance ( Kane et al., 2021 ). Similarly, among Chinese university students, higher levels of mind wandering have been associated with lower learning engagement ( Tan et al., 2026 ). This evidence motivates examining mind wandering as a specific indirect correlate of the negative boredom–engagement relationship. Based on this proposed cognitive pathway, we hypothesized that: H1 : Mind wand",
+  "references": [
+    {
+      "title": "Academic boredom in under- and over-challenging situations",
+      "authors": [
+        "Acee"
+      ],
+      "year": 2010,
+      "doi": "10.1016/j.cedpsych.2009.08.002",
+      "venue": "Contemp. Educ. Psychol."
+    },
+    {
+      "title": "Task aversiveness and procrastination: a multi-dimensional approach to task aversiveness across stages of personal projects",
+      "authors": [
+        "Blunt"
+      ],
+      "year": 2000,
+      "doi": "10.1016/S0191-8869(99)00091-4",
+      "venue": "Pers. Individ. Dif."
+    },
+    {
+      "title": "Self-regulated learning strategies and academic achievement in online higher education learning environments: a systematic review",
+      "authors": [
+        "Broadbent"
+      ],
+      "year": 2015,
+      "doi": "10.1016/j.iheduc.2015.04.007",
+      "venue": "Internet High. Educ."
+    },
+    {
+      "title": "Eveningness and procrastination: an exploration of relationships with mind wandering, sleep quality, self-control, and depression",
+      "authors": [
+        "Carciofo"
+      ],
+      "year": 2025,
+      "doi": "10.3390/ejihpe15050079",
+      "venue": "Eur. J. Investig. Health Psychol. Educ."
+    },
+    {
+      "title": "Boredom: under-aroused and restless",
+      "authors": [
+        "Danckert"
+      ],
+      "year": 2018,
+      "doi": "10.1016/j.concog.2018.03.014",
+      "venue": "Conscious. Cogn."
+    }
+  ]
+}

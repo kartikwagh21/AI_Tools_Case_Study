@@ -1,0 +1,63 @@
+{
+  "paper_id": "P08",
+  "title": "Lifestyle Habits Predict Academic Performance in High School Students: The Adolescent Student Academic Performance Longitudinal Study (ASAP)",
+  "authors": [
+    "Marie-Maude Dubuc",
+    "Mylène Aubertin-Leheudre",
+    "Antony D. Karelis"
+  ],
+  "year": 2019,
+  "venue": "International Journal of Environmental Research and Public Health",
+  "doi": "10.3390/ijerph17010243",
+  "url": "https://doi.org/10.3390/ijerph17010243",
+  "license": "CC-BY",
+  "abstract": "This study aimed to determine if lifestyle habits could predict changes in cognitive control and academic performance in high school students using a longitudinal approach. One hundred and eighty-seven grade seventh to ninth students (mean age: 13.1 ± 1.0 years old) completed a 3-year prospective study. Lifestyle habits, cognitive control, and academic performance were assessed every year during the 3-year study. Results show that in female students, screen time measures were negatively correlated with academic performance and cognitive control. Furthermore, changes (Δs) in sleeping habits were associated with Δs in academic performance in both genders, whereas Δs in eating habits and in studying time were correlated with Δs in academic performance only in male students. Moreover, in female students, screen time, social media use, and eating habits measures seem to predict the variance in the Δs of cognitive control measures (r2 between 8.2% and 21.0%), whereas, in male students, studying time, eating, and sleeping habits appear to explain the variance in the Δs of academic performance measures (r2 between 5.9% and 24.8%). In conclusion, results of the present study indicate that lifestyle habits were able to predict Δs in cognitive control and academic performance of high school students during a 3-year period.",
+  "full_text": "Title: Lifestyle Habits Predict Academic Performance in High School Students: The Adolescent Student Academic Performance Longitudinal Study (ASAP)\nAuthors: Marie-Maude Dubuc, Mylène Aubertin-Leheudre, Antony D. Karelis (2019)\nVenue: International Journal of Environmental Research and Public Health | License: CC-BY\n\nAbstract:\nThis study aimed to determine if lifestyle habits could predict changes in cognitive control and academic performance in high school students using a longitudinal approach. One hundred and eighty-seven grade seventh to ninth students (mean age: 13.1 ± 1.0 years old) completed a 3-year prospective study. Lifestyle habits, cognitive control, and academic performance were assessed every year during the 3-year study. Results show that in female students, screen time measures were negatively correlated with academic performance and cognitive control. Furthermore, changes (Δs) in sleeping habits were associated with Δs in academic performance in both genders, whereas Δs in eating habits and in studying time were correlated with Δs in academic performance only in male students. Moreover, in female students, screen time, social media use, and eating habits measures seem to predict the variance in the Δs of cognitive control measures (r2 between 8.2% and 21.0%), whereas, in male students, studying time, eating, and sleeping habits appear to explain the variance in the Δs of academic performance measures (r2 between 5.9% and 24.8%). In conclusion, results of the present study indicate that lifestyle habits were able to predict Δs in cognitive control and academic performance of high school students during a 3-year period.",
+  "references": [
+    {
+      "title": "A model of the development of frontal lobe functioning: Findings from a meta-analysis",
+      "authors": [
+        "Romine"
+      ],
+      "year": 2005,
+      "doi": "10.1207/s15324826an1204_2",
+      "venue": "Appl. Neuropsychol."
+    },
+    {
+      "title": "Health associations with meeting new 24-hour movement guidelines for Canadian children and youth",
+      "authors": [
+        "Carson"
+      ],
+      "year": 2017,
+      "doi": "10.1016/j.ypmed.2016.12.005",
+      "venue": "Prev. Med."
+    },
+    {
+      "title": "Smoking, physical activity and breakfast consumption among secondary school students in a southwestern Ontario community",
+      "authors": [
+        "Cohen"
+      ],
+      "year": 2003,
+      "doi": "10.1007/BF03405051",
+      "venue": "Can. J. Public Health"
+    },
+    {
+      "title": "Associations between 24 hour movement behaviours and global cognition in US children: A cross-sectional observational study",
+      "authors": [
+        "Walsh"
+      ],
+      "year": 2018,
+      "doi": "10.1016/S2352-4642(18)30278-5",
+      "venue": "Lancet Child. Adolesc. Health"
+    },
+    {
+      "title": "Motor skills and school performance in children with daily physical education in school—A 9-year intervention study",
+      "authors": [
+        "Ericsson"
+      ],
+      "year": 2014,
+      "doi": "10.1111/j.1600-0838.2012.01458.x",
+      "venue": "Scand. J. Med. Sci. Sports"
+    }
+  ]
+}

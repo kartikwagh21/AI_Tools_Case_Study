@@ -1,0 +1,63 @@
+{
+  "paper_id": "P06",
+  "title": "AI Use and Academic Performance Among University Students: The Role of Study Habits",
+  "authors": [
+    "Jessica María Rojas-Mora",
+    "Diógenes de Jesús Ramírez-Ramírez",
+    "Cristian David Correa-Álvarez"
+  ],
+  "year": 2026,
+  "venue": "Societies",
+  "doi": "10.3390/soc16120435",
+  "url": "https://doi.org/10.3390/soc16120435",
+  "license": "CC-BY",
+  "abstract": "This study examines how students’ routine use of artificial intelligence (AI) for study relates to academic performance after accounting for study habits and student characteristics. The analysis is based on a cleaned cross-sectional survey of 357 university students across 14 academic programs and considers two outcomes: self-reported cumulative grade point average (GPA) and self-rated academic performance. AI use is captured through study-related frequency, perceived usefulness for understanding course content, and the breadth of tools used. AI use was widespread: 61.1% of respondents reported using AI almost always or always for study, 94.4% indicated that AI helped them understand course topics, and students reported using 2.72 tools on average. ChatGPT was the most commonly used tool. At the bivariate level, GPA showed weak associations with AI-related measures (ρ=0.082 to 0.101), while stronger relationships were observed for independent study time (ρ=0.217, p&lt;0.001) and study method effectiveness (ρ=0.298, p&lt;0.001). In adjusted models, study method effectiveness was the most consistent correlate of both GPA (b=0.119, p&lt;0.001) and self-rated performance (OR =2.060, p&lt;0.001). Independent study time was positively associated with GPA (b=0.037, p=0.007), whereas AI use frequency, perceived usefulness, and number of tools were not statistically significant once controls were included. The confidence intervals did not rule out potentially meaningful associations. Overall, AI was widely integrated into students’ study routines, while study method effectiveness showed more consistent associations with both academic outcomes. Because the survey did not distinguish between different purposes or quality of AI use, the findings cannot determine whether these relationships vary according to how students use AI.",
+  "full_text": "Title: AI Use and Academic Performance Among University Students: The Role of Study Habits\nAuthors: Jessica María Rojas-Mora, Diógenes de Jesús Ramírez-Ramírez, Cristian David Correa-Álvarez (2026)\nVenue: Societies | License: CC-BY\n\nAbstract:\nThis study examines how students’ routine use of artificial intelligence (AI) for study relates to academic performance after accounting for study habits and student characteristics. The analysis is based on a cleaned cross-sectional survey of 357 university students across 14 academic programs and considers two outcomes: self-reported cumulative grade point average (GPA) and self-rated academic performance. AI use is captured through study-related frequency, perceived usefulness for understanding course content, and the breadth of tools used. AI use was widespread: 61.1% of respondents reported using AI almost always or always for study, 94.4% indicated that AI helped them understand course topics, and students reported using 2.72 tools on average. ChatGPT was the most commonly used tool. At the bivariate level, GPA showed weak associations with AI-related measures (ρ=0.082 to 0.101), while stronger relationships were observed for independent study time (ρ=0.217, p&lt;0.001) and study method effectiveness (ρ=0.298, p&lt;0.001). In adjusted models, study method effectiveness was the most consistent correlate of both GPA (b=0.119, p&lt;0.001) and self-rated performance (OR =2.060, p&lt;0.001). Independent study time was positively associated with GPA (b=0.037, p=0.007), whereas AI use frequency, perceived usefulness, and number of tools were not statistically significant once controls were included. The confidence intervals did not rule out potentially meaningful associations. Overall, AI was widely integrated into students’ study routines, while study method effectiveness showed more consistent associations with both academic outcomes. Because the survey did not distinguish between different purposes or quality of AI use, the findings cannot determine whether these relationships vary according to how students use AI.",
+  "references": [
+    {
+      "title": "Artificial intelligence in studies—Use of ChatGPT and AI-based tools among students in Germany",
+      "authors": [
+        "Mayer"
+      ],
+      "year": 2023,
+      "doi": "10.1057/s41599-023-02304-7",
+      "venue": "Humanit. Soc. Sci. Commun."
+    },
+    {
+      "title": "Perceptions and usage of AI chatbots among students in higher education across genders, academic levels and fields of study",
+      "authors": [
+        "Ou"
+      ],
+      "year": 2024,
+      "doi": "10.1016/j.caeai.2024.100259",
+      "venue": "Comput. Educ. Artif. Intell."
+    },
+    {
+      "title": "ChatGPT for good? On opportunities and challenges of large language models for education",
+      "authors": [
+        "Kasneci"
+      ],
+      "year": 2023,
+      "doi": "10.1016/j.lindif.2023.102274",
+      "venue": "Learn. Individ. Differ."
+    },
+    {
+      "title": "What if the devil is my guardian angel? ChatGPT as a case study of using chatbots in education",
+      "authors": [
+        "Tlili"
+      ],
+      "year": 2023,
+      "doi": "10.1186/s40561-023-00237-x",
+      "venue": "Smart Learn. Environ."
+    },
+    {
+      "title": "“So what if ChatGPT wrote it?” Multidisciplinary perspectives on opportunities, challenges, and implications of generative conversational AI for research, practice, and policy",
+      "authors": [
+        "Dwivedi"
+      ],
+      "year": 2023,
+      "doi": null,
+      "venue": "Int. J. Inf. Manag."
+    }
+  ]
+}

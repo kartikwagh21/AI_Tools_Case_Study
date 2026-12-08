@@ -1,0 +1,488 @@
+[
+  {
+    "case_id": "C01",
+    "source_paper_id": "P01",
+    "case_type": "real_valid",
+    "cited_title": "Balanced time perspective, time management disposition, and resilience: a moderated mediation model of academic performance",
+    "cited_authors": [
+      "Yan Li"
+    ],
+    "cited_year": 2025,
+    "cited_doi": "10.3389/fpsyg.2025.1484152",
+    "claimed_quote": "Objective Time perspective and time management disposition are critical factors influencing academic achievement.",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C02",
+    "source_paper_id": "P02",
+    "case_type": "real_valid",
+    "cited_title": "Academic Performance of Excellence: The Impact of Self-Regulated Learning and Academic Time Management Planning",
+    "cited_authors": [
+      "Ab\u00edlio Afonso Louren\u00e7o",
+      "Maria Ol\u00edmpia Paiva"
+    ],
+    "cited_year": 2024,
+    "cited_doi": "10.3390/knowledge4020016",
+    "claimed_quote": "The Program for International Student Assessment highlights the persistent lack of commitment and motivation among students worldwide in their school",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C03",
+    "source_paper_id": "P03",
+    "case_type": "real_valid",
+    "cited_title": "Mitigating Student Cynicism for Sustainable Academic Performance: University Identification and Academic Self-Efficacy",
+    "cited_authors": [
+      "Burcu Tosun",
+      "Fatih \u00c7etin"
+    ],
+    "cited_year": 2025,
+    "cited_doi": "10.3390/su17104263",
+    "claimed_quote": "This study explores the complex relationships among student cynicism, student\u2013university identification, academic self-efficacy, and academic performance within the context of",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C04",
+    "source_paper_id": "P04",
+    "case_type": "real_valid",
+    "cited_title": "Student health behavior and academic performance",
+    "cited_authors": [
+      "Peter R. Reuter",
+      "Bridget L. Forster"
+    ],
+    "cited_year": 2021,
+    "cited_doi": "10.7717/peerj.11107",
+    "claimed_quote": "Objective To explore the association between health behaviors and habits of university students and academic achievement.",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C05",
+    "source_paper_id": "P05",
+    "case_type": "real_valid",
+    "cited_title": "How Did It Get So Late So Soon? The Effects of Time Management Knowledge and Practice on Students\u2019 Time Management Skills and Academic Performance",
+    "cited_authors": [
+      "Sebastian Trentepohl",
+      "Julia Waldeyer",
+      "Jens Fleischer",
+      "Julian Roelle",
+      "Detlev Leutner",
+      "Joachim Wirth"
+    ],
+    "cited_year": 2022,
+    "cited_doi": "10.3390/su14095097",
+    "claimed_quote": "Time management is regarded as an important prerequisite for effective and efficient learning in higher education.",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C06",
+    "source_paper_id": "P06",
+    "case_type": "real_valid",
+    "cited_title": "AI Use and Academic Performance Among University Students: The Role of Study Habits",
+    "cited_authors": [
+      "Jessica Mar\u00eda Rojas-Mora",
+      "Di\u00f3genes de Jes\u00fas Ram\u00edrez-Ram\u00edrez",
+      "Cristian David Correa-\u00c1lvarez"
+    ],
+    "cited_year": 2026,
+    "cited_doi": "10.3390/soc16120435",
+    "claimed_quote": "This study examines how students\u2019 routine use of artificial intelligence (AI) for study relates to academic performance after accounting for",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C07",
+    "source_paper_id": "P07",
+    "case_type": "real_valid",
+    "cited_title": "Academic procrastination and academic engagement among dentistry students at a Peruvian university: a cross-sectional study",
+    "cited_authors": [
+      "Dorothy Luisa Mel\u00e9ndez Morote",
+      "Alex David Vidal Mosquera",
+      "Heiden Peche Buquez"
+    ],
+    "cited_year": 2026,
+    "cited_doi": "10.3389/fpsyg.2026.1881748",
+    "claimed_quote": "Introduction Academic procrastination is a common self-regulatory difficulty in higher education and may be related to how strongly students engage",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C08",
+    "source_paper_id": "P08",
+    "case_type": "real_valid",
+    "cited_title": "Lifestyle Habits Predict Academic Performance in High School Students: The Adolescent Student Academic Performance Longitudinal Study (ASAP)",
+    "cited_authors": [
+      "Marie-Maude Dubuc",
+      "Myl\u00e8ne Aubertin-Leheudre",
+      "Antony D. Karelis"
+    ],
+    "cited_year": 2019,
+    "cited_doi": "10.3390/ijerph17010243",
+    "claimed_quote": "This study aimed to determine if lifestyle habits could predict changes in cognitive control and academic performance in high school",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C09",
+    "source_paper_id": "P09",
+    "case_type": "real_valid",
+    "cited_title": "Academic boredom and learning engagement among university students: a serial mediation model involving mind wandering and academic procrastination",
+    "cited_authors": [
+      "Zhenghan Jiao",
+      "Shanyan Song",
+      "Yongqiang Li"
+    ],
+    "cited_year": 2026,
+    "cited_doi": "10.3389/fpsyg.2026.2003480",
+    "claimed_quote": "Introduction Academic boredom is common among university students and is associated with lower learning engagement.",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C10",
+    "source_paper_id": "P10",
+    "case_type": "real_valid",
+    "cited_title": "\u201cWhen Will You Graduate?\u201d\u2014A Qualitative Study on Academic Procrastination Among Italian University Students",
+    "cited_authors": [
+      "Jacopo Postiglione",
+      "Elisabetta Fenizia",
+      "Santa Parrello",
+      "Massimiliano Sommantico"
+    ],
+    "cited_year": 2026,
+    "cited_doi": "10.3390/ijerph23030374",
+    "claimed_quote": "Background: In contemporary societies, the pursuit of performance and the experience of urgency emerge as dominant forces shaping individual lives.",
+    "expected_verdict": "Correct",
+    "notes": "Real open-access paper with verbatim quote from abstract."
+  },
+  {
+    "case_id": "C11",
+    "source_paper_id": "P01",
+    "case_type": "real_valid",
+    "cited_title": "Resilience and vulnerability to daily stressors assessed via diary methods",
+    "cited_authors": [
+      "Almeida"
+    ],
+    "cited_year": 2005,
+    "cited_doi": "10.1111/j.0963-7214.2005.00336.x",
+    "claimed_quote": "",
+    "expected_verdict": "Correct",
+    "notes": "Real reference cited inside the paper, verified against Crossref."
+  },
+  {
+    "case_id": "C12",
+    "source_paper_id": "P02",
+    "case_type": "real_valid",
+    "cited_title": "Programa de interven\u00e7\u00e3o em autorregula\u00e7\u00e3o da aprendizagem: Impacto no conhecimento e nas percep\u00e7\u00f5es de estudantes de licenciatura",
+    "cited_authors": [
+      "Arcoverde"
+    ],
+    "cited_year": 2022,
+    "cited_doi": "10.24220/2318-0870v27e2022a5513",
+    "claimed_quote": "",
+    "expected_verdict": "Correct",
+    "notes": "Real reference cited inside the paper, verified against Crossref."
+  },
+  {
+    "case_id": "C13",
+    "source_paper_id": "P01",
+    "case_type": "wrong_author",
+    "cited_title": "Balanced time perspective, time management disposition, and resilience: a moderated mediation model of academic performance",
+    "cited_authors": [
+      "Rohan Deshmukh",
+      "Alex Mercer"
+    ],
+    "cited_year": 2025,
+    "cited_doi": "10.3389/fpsyg.2025.1484152",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper exists, but cited authors do not match actual authors."
+  },
+  {
+    "case_id": "C14",
+    "source_paper_id": "P02",
+    "case_type": "wrong_author",
+    "cited_title": "Academic Performance of Excellence: The Impact of Self-Regulated Learning and Academic Time Management Planning",
+    "cited_authors": [
+      "Rohan Deshmukh",
+      "Alex Mercer"
+    ],
+    "cited_year": 2024,
+    "cited_doi": "10.3390/knowledge4020016",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper exists, but cited authors do not match actual authors."
+  },
+  {
+    "case_id": "C15",
+    "source_paper_id": "P03",
+    "case_type": "wrong_author",
+    "cited_title": "Mitigating Student Cynicism for Sustainable Academic Performance: University Identification and Academic Self-Efficacy",
+    "cited_authors": [
+      "Rohan Deshmukh",
+      "Alex Mercer"
+    ],
+    "cited_year": 2025,
+    "cited_doi": "10.3390/su17104263",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper exists, but cited authors do not match actual authors."
+  },
+  {
+    "case_id": "C16",
+    "source_paper_id": "P04",
+    "case_type": "wrong_author",
+    "cited_title": "Student health behavior and academic performance",
+    "cited_authors": [
+      "Rohan Deshmukh",
+      "Alex Mercer"
+    ],
+    "cited_year": 2021,
+    "cited_doi": "10.7717/peerj.11107",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper exists, but cited authors do not match actual authors."
+  },
+  {
+    "case_id": "C17",
+    "source_paper_id": "P05",
+    "case_type": "wrong_author",
+    "cited_title": "How Did It Get So Late So Soon? The Effects of Time Management Knowledge and Practice on Students\u2019 Time Management Skills and Academic Performance",
+    "cited_authors": [
+      "Rohan Deshmukh",
+      "Alex Mercer"
+    ],
+    "cited_year": 2022,
+    "cited_doi": "10.3390/su14095097",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper exists, but cited authors do not match actual authors."
+  },
+  {
+    "case_id": "C18",
+    "source_paper_id": "P06",
+    "case_type": "wrong_author",
+    "cited_title": "AI Use and Academic Performance Among University Students: The Role of Study Habits",
+    "cited_authors": [
+      "Rohan Deshmukh",
+      "Alex Mercer"
+    ],
+    "cited_year": 2026,
+    "cited_doi": "10.3390/soc16120435",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper exists, but cited authors do not match actual authors."
+  },
+  {
+    "case_id": "C19",
+    "source_paper_id": "P07",
+    "case_type": "wrong_year",
+    "cited_title": "Academic procrastination and academic engagement among dentistry students at a Peruvian university: a cross-sectional study",
+    "cited_authors": [
+      "Dorothy Luisa Mel\u00e9ndez Morote",
+      "Alex David Vidal Mosquera",
+      "Heiden Peche Buquez"
+    ],
+    "cited_year": 2022,
+    "cited_doi": "10.3389/fpsyg.2026.1881748",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper and authors match, but year shifted from 2026 to 2022."
+  },
+  {
+    "case_id": "C20",
+    "source_paper_id": "P08",
+    "case_type": "wrong_year",
+    "cited_title": "Lifestyle Habits Predict Academic Performance in High School Students: The Adolescent Student Academic Performance Longitudinal Study (ASAP)",
+    "cited_authors": [
+      "Marie-Maude Dubuc",
+      "Myl\u00e8ne Aubertin-Leheudre",
+      "Antony D. Karelis"
+    ],
+    "cited_year": 2022,
+    "cited_doi": "10.3390/ijerph17010243",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper and authors match, but year shifted from 2019 to 2022."
+  },
+  {
+    "case_id": "C21",
+    "source_paper_id": "P09",
+    "case_type": "wrong_year",
+    "cited_title": "Academic boredom and learning engagement among university students: a serial mediation model involving mind wandering and academic procrastination",
+    "cited_authors": [
+      "Zhenghan Jiao",
+      "Shanyan Song",
+      "Yongqiang Li"
+    ],
+    "cited_year": 2022,
+    "cited_doi": "10.3389/fpsyg.2026.2003480",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper and authors match, but year shifted from 2026 to 2022."
+  },
+  {
+    "case_id": "C22",
+    "source_paper_id": "P10",
+    "case_type": "wrong_year",
+    "cited_title": "\u201cWhen Will You Graduate?\u201d\u2014A Qualitative Study on Academic Procrastination Among Italian University Students",
+    "cited_authors": [
+      "Jacopo Postiglione",
+      "Elisabetta Fenizia",
+      "Santa Parrello",
+      "Massimiliano Sommantico"
+    ],
+    "cited_year": 2022,
+    "cited_doi": "10.3390/ijerph23030374",
+    "claimed_quote": "",
+    "expected_verdict": "Partly correct",
+    "notes": "Paper and authors match, but year shifted from 2026 to 2022."
+  },
+  {
+    "case_id": "C23",
+    "source_paper_id": "P01",
+    "case_type": "misquoted_text",
+    "cited_title": "Balanced time perspective, time management disposition, and resilience: a moderated mediation model of academic performance",
+    "cited_authors": [
+      "Yan Li"
+    ],
+    "cited_year": 2025,
+    "cited_doi": "10.3389/fpsyg.2025.1484152",
+    "claimed_quote": "All 5,000 participants increased their GPA by exactly 47.3% within two days.",
+    "expected_verdict": "Partly correct",
+    "notes": "Real paper & authors, but claimed quote does not appear in source text."
+  },
+  {
+    "case_id": "C24",
+    "source_paper_id": "P02",
+    "case_type": "misquoted_text",
+    "cited_title": "Academic Performance of Excellence: The Impact of Self-Regulated Learning and Academic Time Management Planning",
+    "cited_authors": [
+      "Ab\u00edlio Afonso Louren\u00e7o",
+      "Maria Ol\u00edmpia Paiva"
+    ],
+    "cited_year": 2024,
+    "cited_doi": "10.3390/knowledge4020016",
+    "claimed_quote": "Students who stopped sleeping entirely achieved optimal long-term productivity.",
+    "expected_verdict": "Partly correct",
+    "notes": "Real paper & authors, but claimed quote does not appear in source text."
+  },
+  {
+    "case_id": "C25",
+    "source_paper_id": "P03",
+    "case_type": "misquoted_text",
+    "cited_title": "Mitigating Student Cynicism for Sustainable Academic Performance: University Identification and Academic Self-Efficacy",
+    "cited_authors": [
+      "Burcu Tosun",
+      "Fatih \u00c7etin"
+    ],
+    "cited_year": 2025,
+    "cited_doi": "10.3390/su17104263",
+    "claimed_quote": "The experiment proved that handwritten notes reduce exam accuracy by 92%.",
+    "expected_verdict": "Partly correct",
+    "notes": "Real paper & authors, but claimed quote does not appear in source text."
+  },
+  {
+    "case_id": "C26",
+    "source_paper_id": "P04",
+    "case_type": "misquoted_text",
+    "cited_title": "Student health behavior and academic performance",
+    "cited_authors": [
+      "Peter R. Reuter",
+      "Bridget L. Forster"
+    ],
+    "cited_year": 2021,
+    "cited_doi": "10.7717/peerj.11107",
+    "claimed_quote": "Every participant used proprietary ThesisTrail software mandated by Chandigarh University.",
+    "expected_verdict": "Partly correct",
+    "notes": "Real paper & authors, but claimed quote does not appear in source text."
+  },
+  {
+    "case_id": "C27",
+    "source_paper_id": "P01",
+    "case_type": "fabricated_title",
+    "cited_title": "Quantum Pomodoro: Hyper-Neural Study Schedules in Chandigarh Colleges",
+    "cited_authors": [
+      "A. Verma",
+      "K. Gill"
+    ],
+    "cited_year": 2024,
+    "cited_doi": null,
+    "claimed_quote": "Participants achieved 100% productivity gains overnight.",
+    "expected_verdict": "Wrong",
+    "notes": "Synthetic fabricated paper testing detection of non-existent references."
+  },
+  {
+    "case_id": "C28",
+    "source_paper_id": "P02",
+    "case_type": "fabricated_title",
+    "cited_title": "Telepathic Peer Tutoring and Dopamine Loops in Undergraduate Calculus",
+    "cited_authors": [
+      "M. Vance",
+      "L. Thorne"
+    ],
+    "cited_year": 2023,
+    "cited_doi": null,
+    "claimed_quote": "Participants achieved 100% productivity gains overnight.",
+    "expected_verdict": "Wrong",
+    "notes": "Synthetic fabricated paper testing detection of non-existent references."
+  },
+  {
+    "case_id": "C29",
+    "source_paper_id": "P03",
+    "case_type": "fabricated_title",
+    "cited_title": "Zero-Effort Mastery: Why Sleeping 18 Hours Doubles STEM Productivity",
+    "cited_authors": [
+      "P. Kulkarni",
+      "S. Rao"
+    ],
+    "cited_year": 2025,
+    "cited_doi": null,
+    "claimed_quote": "Participants achieved 100% productivity gains overnight.",
+    "expected_verdict": "Wrong",
+    "notes": "Synthetic fabricated paper testing detection of non-existent references."
+  },
+  {
+    "case_id": "C30",
+    "source_paper_id": "P04",
+    "case_type": "fabricated_title",
+    "cited_title": "Blockchain-Verified Flashcards for Automatic PhD Completion",
+    "cited_authors": [
+      "J. Sterling"
+    ],
+    "cited_year": 2022,
+    "cited_doi": null,
+    "claimed_quote": "Participants achieved 100% productivity gains overnight.",
+    "expected_verdict": "Wrong",
+    "notes": "Synthetic fabricated paper testing detection of non-existent references."
+  },
+  {
+    "case_id": "C31",
+    "source_paper_id": "P01",
+    "case_type": "unverifiable_incomplete",
+    "cited_title": "Internal Student Survey Report",
+    "cited_authors": [
+      "Anonymous"
+    ],
+    "cited_year": null,
+    "cited_doi": null,
+    "claimed_quote": "",
+    "expected_verdict": "Unverifiable",
+    "notes": "Too vague/incomplete (missing authors, year, DOI) to verify reliably."
+  },
+  {
+    "case_id": "C32",
+    "source_paper_id": "P02",
+    "case_type": "unverifiable_incomplete",
+    "cited_title": "Study on Productivity",
+    "cited_authors": [],
+    "cited_year": null,
+    "cited_doi": null,
+    "claimed_quote": "",
+    "expected_verdict": "Unverifiable",
+    "notes": "Too vague/incomplete (missing authors, year, DOI) to verify reliably."
+  }
+]

@@ -1,0 +1,286 @@
+{
+  "tool": "qwen",
+  "model": "qwen/qwen3.8-27b",
+  "papers_tested": [
+    "P01",
+    "P02",
+    "P03"
+  ],
+  "iterations": [
+    {
+      "version": "v1",
+      "avg_rubric_score": 4,
+      "max_possible": 25,
+      "json_pass_rate_pct": 0.0,
+      "avg_quote_verification_pct": 0.0,
+      "avg_latency_sec": 12.93,
+      "per_paper": [
+        {
+          "paper_id": "P01",
+          "score": 4,
+          "breakdown": {
+            "json_validity": 0,
+            "schema_completeness": 0,
+            "quote_grounding": 1,
+            "anti_hallucination": 2,
+            "paraphrase_quality": 1,
+            "total_score": 4,
+            "rationale": "JSON=0/5, Schema=0/5, Quotes=1/5, Anti-Hallucination=2/5, Paraphrase=1/5"
+          },
+          "error": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+          "sample_output": "Based on the provided text, here is a summary of the paper **\"Balanced time perspective, time management disposition, and resilience: a moderated mediation model of academic performance\"** by Yan Li (2025).\n\n### **Research Question**\nThe study aims to investigate the relationship between **Balanced Time Perspective (BTP)** and **academic performance** in high school students. Specifically, it seeks to:\n1.  Determine if BTP positively predicts academic performance.\n2.  Examine the **mediating rol"
+        },
+        {
+          "paper_id": "P02",
+          "score": 4,
+          "breakdown": {
+            "json_validity": 0,
+            "schema_completeness": 0,
+            "quote_grounding": 1,
+            "anti_hallucination": 2,
+            "paraphrase_quality": 1,
+            "total_score": 4,
+            "rationale": "JSON=0/5, Schema=0/5, Quotes=1/5, Anti-Hallucination=2/5, Paraphrase=1/5"
+          },
+          "error": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+          "sample_output": "Based on the provided abstract and metadata, here is a summary of the paper **\"Academic Performance of Excellence: The Impact of Self-Regulated Learning and Academic Time Management Planning\"** by Ab\u00edlio Afonso Louren\u00e7o and Maria Ol\u00edmpia Paiva (2024).\n\n### **Overview**\nThis study investigates how self-regulated learning (SRL) and time management planning influence academic performance, specifically in Mother Tongue and Mathematics. It addresses the global concern of declining student motivation "
+        },
+        {
+          "paper_id": "P03",
+          "score": 4,
+          "breakdown": {
+            "json_validity": 0,
+            "schema_completeness": 0,
+            "quote_grounding": 1,
+            "anti_hallucination": 2,
+            "paraphrase_quality": 1,
+            "total_score": 4,
+            "rationale": "JSON=0/5, Schema=0/5, Quotes=1/5, Anti-Hallucination=2/5, Paraphrase=1/5"
+          },
+          "error": "Invalid JSON: Expecting value: line 1 column 1 (char 0)",
+          "sample_output": "Based on the provided abstract, here is a summary of the paper **\"Mitigating Student Cynicism for Sustainable Academic Performance: University Identification and Academic Self-Efficacy\"** by Burcu Tosun and Fatih \u00c7etin (2025).\n\n### **Research Question**\nThe study investigates the complex relationships among **student cynicism**, **student\u2013university identification**, **academic self-efficacy**, and **academic performance** within the context of Turkish higher education. Specifically, it examines"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "avg_rubric_score": 24.33,
+      "max_possible": 25,
+      "json_pass_rate_pct": 100.0,
+      "avg_quote_verification_pct": 77.8,
+      "avg_latency_sec": 1.82,
+      "per_paper": [
+        {
+          "paper_id": "P01",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n\"paper_id\": \"P01\",\n\"research_question\": \"How does balanced time perspective (BTP) influence academic performance in high school students, specifically through the mediating role of time management disposition and the moderating role of resilience?\",\n\"methodology\": \"A cross-sectional study involving 1,076 high school students (aged 15-19) who completed self-report questionnaires assessing BTP, time management disposition, and resilience. Academic performance was measured using standardized scho"
+        },
+        {
+          "paper_id": "P02",
+          "score": 24,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 4,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 24,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=4/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n\"paper_id\": \"P02\",\n\"research_question\": \"What is the impact of the relationships between self-regulated learning processes and the planning of time management dedicated to school activities on student performance, specifically in Mother Tongue and Mathematics?\",\n\"methodology\": \"A quantitative study involving a sample of 688 primary school students in northern Portugal. Data was collected using the Inventory of Self-Regulated Learning Processes, the Inventory of Time Management Planning, a pers"
+        },
+        {
+          "paper_id": "P03",
+          "score": 24,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 4,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 24,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=4/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n  \"paper_id\": \"P03\",\n  \"research_question\": \"How do student cynicism (across academic, policy-related, institutional, and social dimensions), student\u2013university identification, and academic self-efficacy relate to academic performance in Turkish higher education?\",\n  \"methodology\": \"A cross-sectional survey design using self-reported measures collected from 630 university students in Ankara, T\u00fcrkiye, grounded in social identity and social cognitive theories.\",\n  \"key_findings\": [\n    {\n      \""
+        }
+      ]
+    },
+    {
+      "version": "v3",
+      "avg_rubric_score": 25,
+      "max_possible": 25,
+      "json_pass_rate_pct": 100.0,
+      "avg_quote_verification_pct": 100.0,
+      "avg_latency_sec": 22.74,
+      "per_paper": [
+        {
+          "paper_id": "P01",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n\"paper_id\": \"P01\",\n\"research_question\": \"How does balanced time perspective (BTP) influence academic performance in high school students, and what are the mediating and moderating roles of time management disposition and resilience in this relationship?\",\n\"methodology\": \"A cross-sectional study involving 1,076 high school students (aged 15-19) who completed self-report questionnaires for BTP, time management disposition, and resilience. Academic performance was measured via standardized school"
+        },
+        {
+          "paper_id": "P02",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n  \"paper_id\": \"P02\",\n  \"research_question\": \"What is the impact of the relationships between self-regulated learning processes and the planning of time management dedicated to school activities on student performance in Mother Tongue and Mathematics?\",\n  \"methodology\": \"The study utilized the Inventory of Self-Regulated Learning Processes, the Inventory of Time Management Planning, a personal data sheet, and a school data sheet. The sample consisted of 688 students from primary schools in nort"
+        },
+        {
+          "paper_id": "P03",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n\"paper_id\": \"P03\",\n\"research_question\": \"How do student cynicism, university identification, and academic self-efficacy interact to influence academic performance in Turkish higher education?\",\n\"methodology\": \"Cross-sectional survey design using self-reported measures collected from 630 university students in Ankara, T\u00fcrkiye, grounded in social identity and social cognitive theories.\",\n\"key_findings\": [\n{\n\"claim\": \"Institutional cynicism is the most significant negative predictor of student-un"
+        }
+      ]
+    },
+    {
+      "version": "v4",
+      "avg_rubric_score": 25,
+      "max_possible": 25,
+      "json_pass_rate_pct": 100.0,
+      "avg_quote_verification_pct": 100.0,
+      "avg_latency_sec": 24.75,
+      "per_paper": [
+        {
+          "paper_id": "P01",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n\"paper_id\": \"P01\",\n\"research_question\": \"How does balanced time perspective (BTP) influence academic performance in high school students, and what are the mediating and moderating roles of time management disposition and resilience in this relationship?\",\n\"methodology\": \"A cross-sectional study involving 1,076 high school students (aged 15-19) who completed self-report questionnaires for BTP, time management disposition, and resilience. Academic performance was measured using standardized scho"
+        },
+        {
+          "paper_id": "P02",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n\"paper_id\": \"P02\",\n\"research_question\": \"What is the impact of the relationships between self-regulated learning processes and the planning of time management dedicated to school activities on student performance in Mother Tongue and Mathematics?\",\n\"methodology\": \"The study utilized the Inventory of Self-Regulated Learning Processes, the Inventory of Time Management Planning, a personal data sheet, and a school data sheet to analyze a sample of 688 students from primary schools in northern Por"
+        },
+        {
+          "paper_id": "P03",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n\"paper_id\": \"P03\",\n\"research_question\": \"How do student cynicism, university identification, and academic self-efficacy interact to influence academic performance in Turkish higher education?\",\n\"methodology\": \"Cross-sectional survey design using self-reported measures collected from 630 university students in Ankara, T\u00fcrkiye, grounded in social identity and social cognitive theories.\",\n\"key_findings\": [\n{\n\"claim\": \"Institutional cynicism has the strongest negative impact on how students identi"
+        }
+      ]
+    },
+    {
+      "version": "v5",
+      "avg_rubric_score": 25,
+      "max_possible": 25,
+      "json_pass_rate_pct": 100.0,
+      "avg_quote_verification_pct": 100.0,
+      "avg_latency_sec": 22.59,
+      "per_paper": [
+        {
+          "paper_id": "P01",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n  \"paper_id\": \"P01\",\n  \"research_question\": \"How does balanced time perspective influence academic performance through time management disposition, and how does resilience moderate this indirect relationship?\",\n  \"methodology\": \"The study surveyed 1,076 high school students using self-report questionnaires for balanced time perspective, time management disposition, and resilience. Academic performance was assessed via standardized school test scores, and data were analyzed using the PROCESS ma"
+        },
+        {
+          "paper_id": "P02",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n  \"paper_id\": \"P02\",\n  \"research_question\": \"How do self-regulated learning processes and time management planning influence student academic performance in Mother Tongue and Mathematics?\",\n  \"methodology\": \"The study analyzed data from 688 primary school students in northern Portugal using the Inventory of Self-Regulated Learning Processes and the Inventory of Time Management Planning. School and personal data sheets were also utilized to assess performance in specific subjects.\",\n  \"key_find"
+        },
+        {
+          "paper_id": "P03",
+          "score": 25,
+          "breakdown": {
+            "json_validity": 5,
+            "schema_completeness": 5,
+            "quote_grounding": 5,
+            "anti_hallucination": 5,
+            "paraphrase_quality": 5,
+            "total_score": 25,
+            "rationale": "JSON=5/5, Schema=5/5, Quotes=5/5, Anti-Hallucination=5/5, Paraphrase=5/5"
+          },
+          "error": null,
+          "sample_output": "{\n  \"paper_id\": \"P03\",\n  \"research_question\": \"How do student cynicism, university identification, and academic self-efficacy interact to influence academic performance in Turkish higher education?\",\n  \"methodology\": \"The study utilized a cross-sectional survey design with self-reported measures collected from 630 university students in Ankara, T\u00fcrkiye. It applied social identity and social cognitive theories to analyze the relationships among the variables.\",\n  \"key_findings\": [\n    {\n      \"cl"
+        }
+      ]
+    }
+  ]
+}

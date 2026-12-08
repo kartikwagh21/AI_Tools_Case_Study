@@ -1,0 +1,54 @@
+{
+  "qwen": {
+    "model": "qwen/qwen3.8-27b",
+    "avg_rubric_score": 25,
+    "json_pass_rate_pct": 100.0,
+    "avg_quote_verification_pct": 100.0,
+    "avg_latency_sec": 5.09,
+    "avg_input_tokens": 1495,
+    "avg_output_tokens": 592,
+    "details": [
+      {
+        "paper_id": "P01",
+        "score": 25,
+        "latency_sec": 11.828
+      },
+      {
+        "paper_id": "P02",
+        "score": 25,
+        "latency_sec": 1.568
+      },
+      {
+        "paper_id": "P03",
+        "score": 25,
+        "latency_sec": 1.867
+      }
+    ]
+  },
+  "gpt_oss": {
+    "model": "openai/gpt-oss-120b",
+    "avg_rubric_score": 25,
+    "json_pass_rate_pct": 100.0,
+    "avg_quote_verification_pct": 100.0,
+    "avg_latency_sec": 4.46,
+    "avg_input_tokens": 1480,
+    "avg_output_tokens": 1618,
+    "details": [
+      {
+        "paper_id": "P01",
+        "score": 25,
+        "latency_sec": 4.374
+      },
+      {
+        "paper_id": "P02",
+        "score": 25,
+        "latency_sec": 5.524
+      },
+      {
+        "paper_id": "P03",
+        "score": 25,
+        "latency_sec": 3.479
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "paper_id": "P05",
+  "title": "How Did It Get So Late So Soon? The Effects of Time Management Knowledge and Practice on Students’ Time Management Skills and Academic Performance",
+  "authors": [
+    "Sebastian Trentepohl",
+    "Julia Waldeyer",
+    "Jens Fleischer",
+    "Julian Roelle",
+    "Detlev Leutner",
+    "Joachim Wirth"
+  ],
+  "year": 2022,
+  "venue": "Sustainability",
+  "doi": "10.3390/su14095097",
+  "url": "https://doi.org/10.3390/su14095097",
+  "license": "CC-BY",
+  "abstract": "Time management is regarded as an important prerequisite for effective and efficient learning in higher education. However, university students’ time management frequently proves to be deficient, especially with freshman students, who can therefore benefit from appropriate time management interventions. The aim of this study was to compare the effects of an intervention focused on imparting time management knowledge with those of an intervention focused on time management practice. We conducted an experiment with N = 118 university students who took part in a course over the duration of one semester. Participants with a time management deficit at the beginning of the semester (n = 88) were randomly assigned to one of three experimental conditions: (a) time management knowledge, (b) time management practice, (c) control group. Exam scores at the end of the semester were considered as an indicator of participants’ academic performance. The results showed significant time management improvements for both time management intervention groups, but the time management practice group appeared superior. Academic performance was better in the time management practice group also, although the results were inconsistent. The effect of time management practice on academic performance was mediated by students’ time management skills.",
+  "full_text": "Title: How Did It Get So Late So Soon? The Effects of Time Management Knowledge and Practice on Students’ Time Management Skills and Academic Performance\nAuthors: Sebastian Trentepohl, Julia Waldeyer, Jens Fleischer, Julian Roelle, Detlev Leutner, Joachim Wirth (2022)\nVenue: Sustainability | License: CC-BY\n\nAbstract:\nTime management is regarded as an important prerequisite for effective and efficient learning in higher education. However, university students’ time management frequently proves to be deficient, especially with freshman students, who can therefore benefit from appropriate time management interventions. The aim of this study was to compare the effects of an intervention focused on imparting time management knowledge with those of an intervention focused on time management practice. We conducted an experiment with N = 118 university students who took part in a course over the duration of one semester. Participants with a time management deficit at the beginning of the semester (n = 88) were randomly assigned to one of three experimental conditions: (a) time management knowledge, (b) time management practice, (c) control group. Exam scores at the end of the semester were considered as an indicator of participants’ academic performance. The results showed significant time management improvements for both time management intervention groups, but the time management practice group appeared superior. Academic performance was better in the time management practice group also, although the results were inconsistent. The effect of time management practice on academic performance was mediated by students’ time management skills.",
+  "references": [
+    {
+      "title": "Negotiating the freshman year: Challenges and strategies among first-year college students",
+      "authors": [
+        "Clark"
+      ],
+      "year": 2005,
+      "doi": "10.1353/csd.2005.0022",
+      "venue": "J. Coll. Stud. Dev."
+    },
+    {
+      "title": "The relation between self-regulated learning and academic achievement across childhood and adolescence: A meta-analysis",
+      "authors": [
+        "Dent"
+      ],
+      "year": 2016,
+      "doi": "10.1007/s10648-015-9320-8",
+      "venue": "Educ. Psychol. Rev."
+    },
+    {
+      "title": "Mind the gap: Are students prepared for higher education?",
+      "authors": [
+        "Lowe"
+      ],
+      "year": 2003,
+      "doi": "10.1080/03098770305629",
+      "venue": "J. Furth. High. Educ."
+    },
+    {
+      "title": "A conceptual framework for assessing motivation and self-regulated learning in college students",
+      "authors": [
+        "Pintrich"
+      ],
+      "year": 2004,
+      "doi": "10.1007/s10648-004-0006-x",
+      "venue": "Educ. Psychol. Rev."
+    },
+    {
+      "title": "‘It’s almost a mindset that teachers need to change’: First-year students’ need to be inducted into time management",
+      "authors": [
+        "Jansen"
+      ],
+      "year": 2010,
+      "doi": "10.1080/03075070903383211",
+      "venue": "Stud. High. Educ."
+    }
+  ]
+}

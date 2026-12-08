@@ -1,0 +1,102 @@
+{
+  "tool": "qwen",
+  "model": "qwen/qwen3.8-27b",
+  "paper_id": "P01",
+  "total_runs": 10,
+  "schema_pass_rate_pct": 100.0,
+  "mean_score": 25,
+  "stdev_score": 0.0,
+  "mean_latency_sec": 11.41,
+  "runs": [
+    {
+      "run": 1,
+      "latency_sec": 27.037,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 2,
+      "latency_sec": 10.769,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 3,
+      "latency_sec": 12.14,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 4,
+      "latency_sec": 2.73,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 5,
+      "latency_sec": 7.903,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 6,
+      "latency_sec": 1.558,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 7,
+      "latency_sec": 7.456,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 8,
+      "latency_sec": 15.353,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 9,
+      "latency_sec": 12.762,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    },
+    {
+      "run": 10,
+      "latency_sec": 16.349,
+      "schema_valid": true,
+      "verified_quotes": 3,
+      "total_quotes": 3,
+      "rubric_score": 25,
+      "hallucination_notes": "None"
+    }
+  ]
+}

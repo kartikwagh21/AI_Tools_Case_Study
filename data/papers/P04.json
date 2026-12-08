@@ -1,0 +1,62 @@
+{
+  "paper_id": "P04",
+  "title": "Student health behavior and academic performance",
+  "authors": [
+    "Peter R. Reuter",
+    "Bridget L. Forster"
+  ],
+  "year": 2021,
+  "venue": "PeerJ",
+  "doi": "10.7717/peerj.11107",
+  "url": "https://doi.org/10.7717/peerj.11107",
+  "license": "CC-BY",
+  "abstract": "Objective To explore the association between health behaviors and habits of university students and academic achievement. Participants Six hundred fourteen undergraduate students at a state university in the United States. Methods Students were invited over a 2-year period to participate in an anonymous online survey that asked questions concerning a wide range of health behaviors and habits; participants were asked to report their current grade point average (GPA). Standard Least Squares Models were used to examine differences in self-reported GPA across the different health behaviors and habits, with individuals as replicates. Results The study found positive associations between breakfast consumption, physical activity, and strength training and self-reported GPA, and negative associations between the hours of sleep per night, hours worked per week, fast food and energy drinks consumption, and use of marijuana, alcohol and electronic vaping products. Conclusions While there is an association for some of the studied health behaviors and habits with self-reported GPA, the effect sizes for these health behaviors were low. The significant effect of vaping on GPA as well as the increased use reported in this study indicates that the topic should be explored further. Furthermore, students should be educated on the potential positive and negative effects of health behavior choices to help them make better choices.",
+  "full_text": "Title: Student health behavior and academic performance\nAuthors: Peter R. Reuter, Bridget L. Forster (2021)\nVenue: PeerJ | License: CC-BY\n\nAbstract:\nObjective To explore the association between health behaviors and habits of university students and academic achievement. Participants Six hundred fourteen undergraduate students at a state university in the United States. Methods Students were invited over a 2-year period to participate in an anonymous online survey that asked questions concerning a wide range of health behaviors and habits; participants were asked to report their current grade point average (GPA). Standard Least Squares Models were used to examine differences in self-reported GPA across the different health behaviors and habits, with individuals as replicates. Results The study found positive associations between breakfast consumption, physical activity, and strength training and self-reported GPA, and negative associations between the hours of sleep per night, hours worked per week, fast food and energy drinks consumption, and use of marijuana, alcohol and electronic vaping products. Conclusions While there is an association for some of the studied health behaviors and habits with self-reported GPA, the effect sizes for these health behaviors were low. The significant effect of vaping on GPA as well as the increased use reported in this study indicates that the topic should be explored further. Furthermore, students should be educated on the potential positive and negative effects of health behavior choices to help them make better choices.",
+  "references": [
+    {
+      "title": "The effects of breakfast on behavior and academic performance in children and adolescents",
+      "authors": [
+        "Adolphus"
+      ],
+      "year": 2013,
+      "doi": "10.3389/fnhum.2013.00425",
+      "venue": "Frontiers in Human Neuroscience"
+    },
+    {
+      "title": "Overall tobacco trends",
+      "authors": [
+        "American Lung Association"
+      ],
+      "year": 2020,
+      "doi": null,
+      "venue": null
+    },
+    {
+      "title": "Work participation and academic achievement: theoretical and practical implications",
+      "authors": [
+        "Andemariam"
+      ],
+      "year": 2015,
+      "doi": null,
+      "venue": "European Journal of Business and Social Sciences"
+    },
+    {
+      "title": "The academic consequences of marijuana use during college",
+      "authors": [
+        "Arria"
+      ],
+      "year": 2015,
+      "doi": "10.1037/adb0000108",
+      "venue": "Psychology of Addictive Behaviors"
+    },
+    {
+      "title": "Nonmedical prescription stimulant use among college students: why we need to do something and what we need to do",
+      "authors": [
+        "Arria"
+      ],
+      "year": 2010,
+      "doi": "10.1080/10550887.2010.509273",
+      "venue": "Journal of Addictive Diseases"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "paper_id": "P07",
+  "title": "Academic procrastination and academic engagement among dentistry students at a Peruvian university: a cross-sectional study",
+  "authors": [
+    "Dorothy Luisa Meléndez Morote",
+    "Alex David Vidal Mosquera",
+    "Heiden Peche Buquez"
+  ],
+  "year": 2026,
+  "venue": "Frontiers in Psychology",
+  "doi": "10.3389/fpsyg.2026.1881748",
+  "url": "https://doi.org/10.3389/fpsyg.2026.1881748",
+  "license": "CC-BY",
+  "abstract": "Introduction Academic procrastination is a common self-regulatory difficulty in higher education and may be related to how strongly students engage with academic work. This study examined the association between academic procrastination and academic engagement among dental students at a Peruvian university. Methods: We conducted a cross-sectional analytical study using 426 complete records from the Lima, Chiclayo, and Arequipa campuses of Universidad de San Martín de Porres. Academic procrastination was represented by a 12-item PASS-derived score, and academic engagement by the 17-item UWES-Student total score and its vigor, dedication, and absorption dimensions. Internal consistency was estimated with Cronbach’s alpha, and associations were evaluated using Spearman’s rho with 95% bootstrap confidence intervals. Results Cronbach’s alpha was 0.954 for the procrastination score, 0.962 for total engagement, 0.912 for vigor, 0.883 for dedication, and 0.912 for absorption. Higher procrastination was moderately associated with lower total engagement (rho = −0.424, 95% CI -0.503 to −0.341; p &amp;lt; 0.001) and lower vigor (rho = −0.425, 95% CI -0.503 to −0.341; p &amp;lt; 0.001). Inverse associations were also observed for dedication (rho = −0.397, 95% CI -0.475 to −0.309; p &amp;lt; 0.001) and absorption (rho = −0.385, 95% CI -0.464 to −0.298; p &amp;lt; 0.001). Conclusion Greater academic procrastination was consistently associated with lower academic engagement in this multicampus sample. Because the study was cross-sectional and based on self-report, the findings do not establish causality or demonstrate that any form of procrastination is adaptive.",
+  "full_text": "Title: Academic procrastination and academic engagement among dentistry students at a Peruvian university: a cross-sectional study\nAuthors: Dorothy Luisa Meléndez Morote, Alex David Vidal Mosquera, Heiden Peche Buquez (2026)\nVenue: Frontiers in Psychology | License: CC-BY\n\nAbstract:\nIntroduction Academic procrastination is a common self-regulatory difficulty in higher education and may be related to how strongly students engage with academic work. This study examined the association between academic procrastination and academic engagement among dental students at a Peruvian university. Methods: We conducted a cross-sectional analytical study using 426 complete records from the Lima, Chiclayo, and Arequipa campuses of Universidad de San Martín de Porres. Academic procrastination was represented by a 12-item PASS-derived score, and academic engagement by the 17-item UWES-Student total score and its vigor, dedication, and absorption dimensions. Internal consistency was estimated with Cronbach’s alpha, and associations were evaluated using Spearman’s rho with 95% bootstrap confidence intervals. Results Cronbach’s alpha was 0.954 for the procrastination score, 0.962 for total engagement, 0.912 for vigor, 0.883 for dedication, and 0.912 for absorption. Higher procrastination was moderately associated with lower total engagement (rho = −0.424, 95% CI -0.503 to −0.341; p &amp;lt; 0.001) and lower vigor (rho = −0.425, 95% CI -0.503 to −0.341; p &amp;lt; 0.001). Inverse associations were also observed for dedication (rho = −0.397, 95% CI -0.475 to −0.309; p &amp;lt; 0.001) and absorption (rho = −0.385, 95% CI -0.464 to −0.298; p &amp;lt; 0.001). Conclusion Greater academic procrastination was consistently associated with lower academic engagement in this multicampus sample. Because the study was cross-sectional and based on self-report, the findings do not establish causality or demonstrate that any form of procrastination is adaptive.\n\nOpen-Access Full-Text Excerpt:\n1. \n[Introduction]\n Academic procrastination, defined as the unnecessary and voluntary delay of academic tasks despite expecting negative consequences, is a frequent problem in higher education and has been associated with lower academic performance, reduced self-regulation, and psychological discomfort among university students from different disciplines ( Wei et al., 2025 ; Araya-Castillo et al., 2023 ). From the perspective of Temporal Motivation Theory, procrastination emerges when students prioritize the immediate reward of postponing a task over the delayed benefits of completing it, especially when task value, expectancy of success, and self-regulatory capacity are low ( Adeel et al., 2023 ; Siaputra, 2010 ). This is mainly observed in students who lack self-efficacy and fear failure, which increases procrastination ( Huanambal-Pérez et al., 2026 ; López et al., 2024 ). This behavior is particularly evident in students with low academic self-efficacy, fear of failure, poor time management, or difficulty regulating motivation, all of which may increase the tendency to postpone academic responsibilities. Academic engagement represents a central construct for understanding students’ involvement in their learning process. It is commonly understood as a positive academic state characterized by vigor, dedication, and absorption. Vigor refers to energy and persistence during academic activities; dedication involves enthusiasm, meaning, and commitment to studies; and absorption refers to concentration and immersion in academic tasks. In this sense, procrastination and engagement may be theoretically opposed constructs, since delaying academic activities can interfere with students’ behavioral, emotional, and cognitive involvement in learning ( Wang and Wang, 2024 ). However, this relationship may not always be linear, as some students may maintain moderate or high engagement despite occasionally postponing tasks. In demanding academic programs such as dentistry, the study of procrastination and engagement is especially relevant. Dental education requires students to integrate theoretical knowledge, laboratory training, clinical procedures, ethical responsibility, and patient care, creating a highly demanding academic environment ( Song et al., 2024 ; Sirois, 2023 ). These conditions may increase stress, academic overload, and difficulty managing time, which can contribute to procrastination. At the same time, the professional and clinical nature of dental training may also promote engagement, since students are progressively exposed to practical responsibilities that demand concentration, persistence, and commitment. Therefore, dental students may present complex profiles in which procrastination coexists with different levels of academic engagement. Previous studies have reported that procrastination is common among dental and health sciences students, with estimates ranging from moderate to high prevalence depending on the population and measurement approach ( Uma et al., 2020 ; Rozental et al., 2022 ). The causes of this phenomenon are multifactorial and include psychological factors, such as anxiety, fear of failure, and low self-efficacy; academic factors, such as workload and evaluation pressure; and contextual factors, such as clinical demands and institutional expectations. In dental students, persistent procrastination may not only affect academic performance but also interfere with the development of professional competencies, particularly when delayed preparation limits participation in theoretical, preclinical, or clinical activities ( Babayiğit et al., 2024 ). Self-efficacy, motivation, and academic engagement have been identified as factors related to procrastination. Students who perceive greater competence, meaning, and motivation in their academic activities may be less likely to postpone tasks in a maladaptive manner ( Ma and Chen, 2024 ; González-Brignardello et al., 2023 ). Rather than claiming a systematic absence of evidence across Latin America, the present study addresses a narrower, context-specific question: whether a PASS-based procrastination score is associated with overall academic engagement and with vigor, dedication, and absorption among dental students enrolled across three campuses of a Peruvian university. Understanding this association can inform student-support strategies focused on self-regulation, time management, motivation, and academic persistence ( Gayary and Kalita, 2025 ; Mori and García, 2022 ). The study therefore aimed to determine the association between academic procrastination and academic engagement among dental students at Universidad de San Martín de Porres in Lima, Chiclayo, and Arequipa during 2025. Secondary objectives were to evaluate the associations between procrastination and the engagement dimensions of vigor, dedication, and absorption. We hypothesized that higher procrastination scores would be associated with lower engagement scores. 2. \n[Mate",
+  "references": [
+    {
+      "title": "When procrastination pays off: role of knowledge sharing ability, autonomous motivation, and task involvement for employee creativity",
+      "authors": [
+        "Adeel"
+      ],
+      "year": 2023,
+      "doi": "10.1016/j.heliyon.2023.e19398",
+      "venue": "Heliyon"
+    },
+    {
+      "title": "Exploring the impact of a sense of purpose on academic performance: unveiling the moderating influence of time management",
+      "authors": [
+        "Ahmad"
+      ],
+      "year": 2024,
+      "doi": "10.1016/j.ssaho.2024.101174",
+      "venue": "Soc Sci Humanit Open"
+    },
+    {
+      "title": "Prevalence of academic procrastination and its negative impact on students",
+      "authors": [
+        "Ahmed"
+      ],
+      "year": 2023,
+      "doi": "10.4103/bbrj.bbrj_64_23",
+      "venue": "Biomed Biotechnol Res. J."
+    },
+    {
+      "title": "Procrastination in university students: a proposal of a theoretical model",
+      "authors": [
+        "Araya-Castillo"
+      ],
+      "year": 2023,
+      "doi": "10.3390/bs13020128",
+      "venue": "Behav. Sci."
+    },
+    {
+      "title": "The interplay of academic procrastination, self-generated stress, and self-reported bruxism among medical and dental students: a cross-sectional study",
+      "authors": [
+        "Babayiğit"
+      ],
+      "year": 2024,
+      "doi": "10.1186/s40359-024-02105-w",
+      "venue": "BMC Psychol."
+    }
+  ]
+}
